@@ -6,38 +6,38 @@
 <title>音がなくても伝わる ショート動画 見せ方テンプレート集</title>
 <style>
 :root{
-  --paper:#F7F5EF;
-  --column:#FCFBF7;
+  --paper:#F7F7FB;
+  --column:#FCFCFE;
   --card:#FFFFFF;
-  --line:#E5E1D8;
-  --line2:#D2CCBF;
-  --ink:#1A1A1A;
-  --ink2:#57544E;
-  --ink3:#6E6A62;
-  --navy-deep:#134A8E;
-  --navy-vivid:#2E74D0;
-  --navy-text:#175394;
-  --navy-soft:#E7EFFB;
-  --navy-bright:#AECCF2;
-  --gold-deep:#3A2E12;
-  --gold-vivid:#B4924F;
-  --gold-text:#7C5E2B;
-  --gold-soft:#F3ECDD;
-  --gold-bright:#D8BE86;
+  --line:#E3E3EE;
+  --line2:#CFCFE0;
+  --ink:#191922;
+  --ink2:#56555F;
+  --ink3:#6D6C76;
+  --violet-deep:#2E1A5E;
+  --violet-vivid:#6C3FD8;
+  --violet-text:#4B2FA6;
+  --violet-soft:#EEEAFA;
+  --violet-bright:#B7A6EE;
+  --cyan-deep:#0C3E52;
+  --cyan-vivid:#1E8FB4;
+  --cyan-text:#146880;
+  --cyan-soft:#E4F3F8;
+  --cyan-bright:#8FD0E2;
   --sans:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic Medium",Meiryo,system-ui,sans-serif;
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-weight:400;font-size:15px;line-height:1.95;letter-spacing:.02em;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;word-break:keep-all;overflow-wrap:break-word;font-feature-settings:"palt" 1}
 svg{max-width:100%;height:auto;display:block}
-.page{max-width:452px;margin:0 auto;background:var(--column);overflow:hidden}
-.progress{position:fixed;top:0;left:0;height:2px;width:0%;background:linear-gradient(90deg,var(--navy-vivid),var(--gold-vivid));z-index:50;transition:width .12s linear}
+.page{max-width:452px;margin:0 auto;background:var(--column);overflow:hidden;border-radius:26px;box-shadow:0 32px 70px -34px rgba(46,26,94,.38)}
+.progress{position:fixed;top:0;left:0;height:2px;width:0%;background:linear-gradient(90deg,var(--cyan-vivid),var(--violet-vivid));z-index:50;transition:width .12s linear}
 .block{padding:60px 30px}
 .divider{height:1px;background:var(--line);margin:0 30px}
-.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:12px;font-weight:600;letter-spacing:.22em;color:var(--gold-text);margin:0 0 18px}
-.eyebrow::before{content:"";width:22px;height:1px;background:var(--gold-text);opacity:.8}
-.dark .eyebrow{color:var(--gold-bright)}
-.dark .eyebrow::before{background:var(--gold-bright)}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:12px;font-weight:600;letter-spacing:.22em;color:var(--violet-text);margin:0 0 18px}
+.eyebrow::before{content:"";width:22px;height:1px;background:var(--violet-text);opacity:.8}
+.dark .eyebrow{color:var(--violet-bright)}
+.dark .eyebrow::before{background:var(--violet-bright)}
 h1,h2,h3{margin:0;font-weight:600;letter-spacing:.01em;font-feature-settings:"palt" 1}
 .h1{font-size:30px;line-height:1.42;color:var(--card)}
 .h2{font-size:22px;line-height:1.5;color:var(--ink)}
@@ -47,7 +47,7 @@ p{margin:0}
 .lead{font-size:15px;color:var(--ink2);line-height:1.95}
 .dark .lead{color:var(--card);opacity:.92}
 .fine{font-size:12.5px;color:var(--ink2);line-height:1.85;letter-spacing:.03em}
-.dark .fine{color:var(--gold-bright);opacity:.9}
+.dark .fine{color:var(--violet-bright);opacity:.9}
 .num{font-weight:600;white-space:nowrap}
 .nowrap{white-space:nowrap}
 strong{font-weight:600;color:var(--ink)}
@@ -60,42 +60,42 @@ strong{font-weight:600;color:var(--ink)}
 figure{margin:26px 0 0}
 section>figure:first-of-type{margin-top:26px}
 figcaption{margin-top:12px;font-size:12.5px;color:var(--ink2);text-align:center;line-height:1.7}
-.dark figcaption{color:var(--gold-bright);opacity:.9}
+.dark figcaption{color:var(--violet-bright);opacity:.9}
 svg text{font-family:var(--sans)}
-.block.dark{background:var(--navy-deep)}
+.block.dark{background:radial-gradient(circle at 1px 1px,rgba(255,255,255,.07) 1px,transparent 1.6px) 0 0/20px 20px,var(--violet-deep)}
 
-/* cover / outro / first（暗地・3箇所のみ） */
-.cover{background:var(--navy-deep);padding:52px 30px 48px;position:relative}
-.badge{display:inline-flex;align-items:center;font-size:12.5px;font-weight:600;letter-spacing:.06em;padding:6px 14px;border-radius:20px;background:rgba(255,255,255,.1);color:var(--gold-bright);border:1px solid rgba(216,190,134,.35)}
+/* cover / outro / first（暗地・3箇所のみ＝スマホ画面のステージ。丸み大きめ＋点グリッドで「画面」を示す） */
+.cover{background:radial-gradient(circle at 1px 1px,rgba(255,255,255,.07) 1px,transparent 1.6px) 0 0/20px 20px,var(--violet-deep);padding:52px 30px 48px;position:relative;border-radius:0 0 30px 30px}
+.badge{display:inline-flex;align-items:center;font-size:12.5px;font-weight:600;letter-spacing:.06em;padding:6px 15px;border-radius:24px;background:rgba(255,255,255,.1);color:var(--violet-bright);border:1px solid rgba(183,166,238,.35)}
 .cover-h1{margin-top:18px}
-.cover-sub{margin-top:14px;font-size:17px;font-weight:600;line-height:1.7;color:var(--gold-bright)}
+.cover-sub{margin-top:14px;font-size:17px;font-weight:600;line-height:1.7;color:var(--violet-bright)}
 .cover-lead{margin-top:24px;display:flex;flex-direction:column;gap:12px}
 .cover-lead-item{display:flex;gap:10px;align-items:flex-start}
-.cover-lead-mark{flex:0 0 20px;width:20px;height:20px;border-radius:50%;background:var(--navy-vivid);border:1px solid rgba(216,190,134,.5);display:flex;align-items:center;justify-content:center;margin-top:2px}
+.cover-lead-mark{flex:0 0 20px;width:20px;height:20px;border-radius:50%;background:var(--cyan-vivid);border:1px solid rgba(183,166,238,.5);display:flex;align-items:center;justify-content:center;margin-top:2px}
 .cover-lead-text{font-size:14px;line-height:1.75;color:var(--card)}
 .cover-meta{margin-top:26px;display:flex;flex-direction:column;gap:8px}
-.cover-meta-row{display:flex;gap:10px;padding:11px 13px;border-radius:8px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12)}
-.cover-meta-k{flex:0 0 76px;font-size:12px;color:var(--gold-bright);opacity:.85;letter-spacing:.04em;padding-top:1px}
+.cover-meta-row{display:flex;gap:10px;padding:11px 13px;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12)}
+.cover-meta-k{flex:0 0 76px;font-size:12px;color:var(--violet-bright);opacity:.85;letter-spacing:.04em;padding-top:1px}
 .cover-meta-v{font-size:13.5px;color:var(--card);line-height:1.6}
 .cover-art{margin-top:28px}
 
-.outro{background:var(--navy-deep);padding:60px 30px 0}
-.foot-divider{margin-top:30px;height:1px;background:var(--gold-bright);opacity:.22}
+.outro{background:radial-gradient(circle at 1px 1px,rgba(255,255,255,.07) 1px,transparent 1.6px) 0 0/20px 20px,var(--violet-deep);padding:60px 30px 0;border-radius:30px 30px 0 0}
+.foot-divider{margin-top:30px;height:1px;background:var(--violet-bright);opacity:.22}
 .foot{padding:22px 0 40px}
-.foot p{font-size:12.5px;color:var(--gold-bright);opacity:.8;line-height:1.9;letter-spacing:.03em}
+.foot p{font-size:12.5px;color:var(--violet-bright);opacity:.8;line-height:1.9;letter-spacing:.03em}
 
 /* prompt（コピペ素材） */
 .prompt-figure{margin-top:26px}
-.prompt-frame{border-radius:10px 10px 0 0;overflow:hidden}
-.prompt-label{padding:12px 16px 0;font-size:12.5px;font-weight:600;color:var(--gold-text);letter-spacing:.06em;background:var(--gold-soft);margin:0}
-.prompt-body{margin:0;padding:14px 16px 16px;background:var(--gold-soft);font-size:13px;line-height:1.9;color:var(--ink2);white-space:pre-wrap;font-family:var(--sans);border-left:3px solid var(--gold-vivid);border-radius:0 0 8px 8px}
+.prompt-frame{border-radius:16px 16px 0 0;overflow:hidden;box-shadow:0 14px 30px -20px rgba(46,26,94,.3)}
+.prompt-label{padding:14px 18px 0;font-size:12.5px;font-weight:600;color:var(--violet-text);letter-spacing:.06em;background:var(--violet-soft);margin:0}
+.prompt-body{margin:0;padding:14px 18px 18px;background:var(--violet-soft);font-size:13px;line-height:1.9;color:var(--ink2);white-space:pre-wrap;font-family:var(--sans);border-left:3px solid var(--violet-vivid);border-radius:0 0 14px 14px}
 
 /* howto（プロンプトの使い方カード） */
-.howto{margin-top:22px;padding:16px 17px;border-radius:10px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold-vivid)}
+.howto{margin-top:22px;padding:16px 17px;border-radius:18px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--violet-vivid);box-shadow:0 16px 34px -24px rgba(46,26,94,.28)}
 .howto-steps{margin:12px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
 .howto-steps li{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;color:var(--ink);line-height:1.8}
 .howto-steps li>span:last-child{flex:1;min-width:0}
-.howto-n{flex:0 0 20px;width:20px;height:20px;border-radius:50%;background:var(--gold-soft);border:1px solid var(--gold-vivid);color:var(--gold-text);font-size:12px;font-weight:600;display:flex;align-items:center;justify-content:center;margin-top:3px}
+.howto-n{flex:0 0 20px;width:20px;height:20px;border-radius:50%;background:var(--violet-soft);border:1px solid var(--violet-vivid);color:var(--violet-text);font-size:12px;font-weight:600;display:flex;align-items:center;justify-content:center;margin-top:3px}
 
 .reveal{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
 .reveal.in{opacity:1;transform:none}
@@ -122,11 +122,12 @@ svg text{font-family:var(--sans)}
   <figure class="cover-art">
     <svg viewBox="0 0 330 190" role="img" aria-labelledby="fig1-title">
       <title id="fig1-title">暗地の上に縦型フレームが1つあり、その中央に大きな文字の塊が浮かぶ。フレーム下の帯だけ薄い。文字塊の縁が強調色になっている図</title>
-      <rect x="105" y="14" width="120" height="164" rx="16" fill="none" stroke="var(--card)" stroke-opacity=".28" stroke-width="2"/>
-      <rect x="122" y="72" width="86" height="50" rx="10" fill="rgba(255,255,255,.08)" stroke="var(--gold-vivid)" stroke-width="2"/>
-      <rect x="134" y="86" width="62" height="8" rx="4" fill="var(--card)" opacity=".85"/>
-      <rect x="134" y="100" width="46" height="8" rx="4" fill="var(--gold-bright)" opacity=".9"/>
-      <rect x="112" y="156" width="106" height="14" rx="4" fill="rgba(255,255,255,.06)"/>
+      <rect x="97" y="22" width="120" height="164" rx="20" fill="none" stroke="var(--cyan-deep)" stroke-opacity=".6" stroke-width="2"/>
+      <rect x="105" y="14" width="120" height="164" rx="20" fill="none" stroke="var(--card)" stroke-opacity=".28" stroke-width="2"/>
+      <rect x="122" y="72" width="86" height="50" rx="14" fill="rgba(255,255,255,.08)" stroke="var(--violet-vivid)" stroke-width="2"/>
+      <rect x="134" y="86" width="62" height="8" rx="6" fill="var(--card)" opacity=".85"/>
+      <rect x="134" y="100" width="46" height="8" rx="6" fill="var(--violet-bright)" opacity=".9"/>
+      <rect x="112" y="156" width="106" height="14" rx="6" fill="rgba(255,255,255,.06)"/>
     </svg>
     <figcaption>音を<wbr>消しても、<wbr>伝わる。</figcaption>
   </figure>
@@ -139,8 +140,8 @@ svg text{font-family:var(--sans)}
   <figure>
     <svg viewBox="0 0 330 130" role="img" aria-labelledby="fig2-title">
       <title id="fig2-title">横長の帯グラフ。大半を強調色で塗り音なしで見る人を示し、残りを薄色で音ありで見る人を示す</title>
-      <rect x="24" y="50" width="282" height="36" rx="6" fill="var(--line)"/>
-      <rect x="24" y="50" width="240" height="36" rx="6" fill="var(--navy-vivid)"/>
+      <rect x="24" y="50" width="282" height="36" rx="8" fill="var(--line)"/>
+      <rect x="24" y="50" width="240" height="36" rx="8" fill="var(--cyan-vivid)"/>
       <text x="34" y="34" font-size="13" fill="var(--ink)">音なしで見る人</text>
       <text x="282" y="108" text-anchor="end" font-size="13" fill="var(--ink3)">音ありで見る人</text>
     </svg>
@@ -150,16 +151,16 @@ svg text{font-family:var(--sans)}
   <figure>
     <svg viewBox="0 0 330 210" role="img" aria-labelledby="fig3-title">
       <title id="fig3-title">左右2枚のカードの図。左は音あり前提で音の波マークだけの画面、右は音なし前提で大きな文字が乗った画面。右の文字塊だけ強調色</title>
-      <rect x="20" y="16" width="130" height="176" rx="10" fill="var(--card)" stroke="var(--line2)" stroke-width="1.5"/>
+      <rect x="20" y="16" width="130" height="176" rx="14" fill="var(--card)" stroke="var(--line2)" stroke-width="1.5"/>
       <text x="32" y="40" font-size="13" fill="var(--ink2)">音あり前提</text>
       <path d="M70,90 A14,14 0 0 1 70,118" fill="none" stroke="var(--ink3)" stroke-width="2"/>
       <path d="M60,78 A26,26 0 0 1 60,130" fill="none" stroke="var(--ink3)" stroke-width="1.5" opacity=".6"/>
       <circle cx="60" cy="104" r="4" fill="var(--ink3)"/>
-      <rect x="180" y="16" width="130" height="176" rx="10" fill="var(--card)" stroke="var(--gold-vivid)" stroke-width="1.5"/>
+      <rect x="180" y="16" width="130" height="176" rx="14" fill="var(--card)" stroke="var(--violet-vivid)" stroke-width="1.5"/>
       <text x="192" y="40" font-size="13" fill="var(--ink2)">音なし前提</text>
-      <rect x="200" y="80" width="90" height="50" rx="8" fill="var(--gold-soft)" stroke="var(--gold-vivid)" stroke-width="1.5"/>
-      <rect x="212" y="94" width="66" height="8" rx="4" fill="var(--gold-text)" opacity=".8"/>
-      <rect x="212" y="108" width="50" height="8" rx="4" fill="var(--gold-text)" opacity=".6"/>
+      <rect x="200" y="80" width="90" height="50" rx="11" fill="var(--violet-soft)" stroke="var(--violet-vivid)" stroke-width="1.5"/>
+      <rect x="212" y="94" width="66" height="8" rx="6" fill="var(--violet-text)" opacity=".8"/>
+      <rect x="212" y="108" width="50" height="8" rx="6" fill="var(--violet-text)" opacity=".6"/>
     </svg>
     <figcaption>声より<wbr>先に、<wbr>文字で<wbr>伝える。</figcaption>
   </figure>
@@ -174,11 +175,11 @@ svg text{font-family:var(--sans)}
   <figure>
     <svg viewBox="0 0 330 270" role="img" aria-labelledby="fig4-title">
       <title id="fig4-title">縦型フレームの図。中央から上に安全地帯の枠があり、上の帯と下の帯は薄いグレーでここは隠れると示す</title>
-      <rect x="105" y="14" width="120" height="240" rx="16" fill="none" stroke="var(--line2)" stroke-width="2"/>
+      <rect x="105" y="14" width="120" height="240" rx="20" fill="none" stroke="var(--line2)" stroke-width="2"/>
       <rect x="105" y="14" width="120" height="30" fill="var(--line)" opacity=".6"/>
       <rect x="105" y="200" width="120" height="54" fill="var(--line)" opacity=".6"/>
-      <rect x="117" y="60" width="96" height="120" rx="10" fill="none" stroke="var(--gold-vivid)" stroke-width="2" stroke-dasharray="4,3"/>
-      <text x="165" y="124" text-anchor="middle" font-size="13" font-weight="600" fill="var(--gold-text)">安全地帯</text>
+      <rect x="117" y="60" width="96" height="120" rx="14" fill="none" stroke="var(--violet-vivid)" stroke-width="2" stroke-dasharray="4,3"/>
+      <text x="165" y="124" text-anchor="middle" font-size="13" font-weight="600" fill="var(--violet-text)">安全地帯</text>
     </svg>
     <figcaption>真ん中〜上に、<wbr>置く。</figcaption>
   </figure>
@@ -186,14 +187,14 @@ svg text{font-family:var(--sans)}
   <figure>
     <svg viewBox="0 0 330 272" role="img" aria-labelledby="fig5-title">
       <title id="fig5-title">縦型フレームの下の約2割にボタン類を並べ、そこに文字を置くと重なって読めない様子を示す図。下2割を薄い色で示す</title>
-      <rect x="105" y="14" width="120" height="240" rx="16" fill="none" stroke="var(--line2)" stroke-width="2"/>
-      <rect x="105" y="204" width="120" height="50" fill="var(--navy-soft)"/>
+      <rect x="105" y="14" width="120" height="240" rx="20" fill="none" stroke="var(--line2)" stroke-width="2"/>
+      <rect x="105" y="204" width="120" height="50" fill="var(--cyan-soft)"/>
       <circle cx="130" cy="229" r="10" fill="none" stroke="var(--ink3)" stroke-width="1.5"/>
       <circle cx="165" cy="229" r="10" fill="none" stroke="var(--ink3)" stroke-width="1.5"/>
-      <rect x="188" y="221" width="26" height="16" rx="4" fill="none" stroke="var(--ink3)" stroke-width="1.5"/>
-      <rect x="120" y="216" width="90" height="10" rx="3" fill="var(--gold-vivid)" opacity=".5"/>
-      <line x1="112" y1="200" x2="218" y2="200" stroke="var(--gold-vivid)" stroke-width="1.5" stroke-dasharray="3,3"/>
-      <text x="165" y="186" text-anchor="middle" font-size="13" font-weight="600" fill="var(--gold-text)">下2割</text>
+      <rect x="188" y="221" width="26" height="16" rx="6" fill="none" stroke="var(--ink3)" stroke-width="1.5"/>
+      <rect x="120" y="216" width="90" height="10" rx="4" fill="var(--violet-vivid)" opacity=".5"/>
+      <line x1="112" y1="200" x2="218" y2="200" stroke="var(--violet-vivid)" stroke-width="1.5" stroke-dasharray="3,3"/>
+      <text x="165" y="186" text-anchor="middle" font-size="13" font-weight="600" fill="var(--violet-text)">下2割</text>
     </svg>
     <figcaption>下の<span class="num">2割</span>は、<wbr>危ない。</figcaption>
   </figure>
@@ -206,11 +207,11 @@ svg text{font-family:var(--sans)}
   <figure>
     <svg viewBox="0 0 330 220" role="img" aria-labelledby="fig6-title">
       <title id="fig6-title">暗地の上に縦型フレームがあり、中に特大の文字が画面いっぱいに広がる図。文字は白と一部強調色</title>
-      <rect x="70" y="14" width="190" height="192" rx="16" fill="none" stroke="var(--card)" stroke-opacity=".3" stroke-width="2"/>
-      <rect x="90" y="60" width="150" height="100" rx="10" fill="rgba(255,255,255,.06)"/>
-      <rect x="102" y="76" width="126" height="16" rx="6" fill="var(--card)"/>
-      <rect x="102" y="100" width="100" height="16" rx="6" fill="var(--gold-bright)"/>
-      <rect x="102" y="124" width="70" height="16" rx="6" fill="var(--card)" opacity=".7"/>
+      <rect x="70" y="14" width="190" height="192" rx="20" fill="none" stroke="var(--card)" stroke-opacity=".3" stroke-width="2"/>
+      <rect x="90" y="60" width="150" height="100" rx="14" fill="rgba(255,255,255,.06)"/>
+      <rect x="102" y="76" width="126" height="16" rx="8" fill="var(--card)"/>
+      <rect x="102" y="100" width="100" height="16" rx="8" fill="var(--violet-bright)"/>
+      <rect x="102" y="124" width="70" height="16" rx="8" fill="var(--card)" opacity=".7"/>
     </svg>
     <figcaption>1枚目で、<wbr>勝負が<wbr>決まる。</figcaption>
   </figure>
@@ -219,14 +220,14 @@ svg text{font-family:var(--sans)}
   <figure>
     <svg viewBox="0 0 330 210" role="img" aria-labelledby="fig7-title">
       <title id="fig7-title">弱い1枚と強い1枚の対比。左は小さい文字で余白だらけ、右は画面いっぱいの大きな文字。右は強調色の枠</title>
-      <rect x="20" y="16" width="130" height="176" rx="10" fill="rgba(255,255,255,.05)" stroke="rgba(255,255,255,.2)" stroke-width="1.5"/>
+      <rect x="20" y="16" width="130" height="176" rx="14" fill="rgba(255,255,255,.05)" stroke="rgba(255,255,255,.2)" stroke-width="1.5"/>
       <text x="32" y="40" font-size="13" fill="var(--card)" opacity=".8">小さい文字</text>
-      <rect x="60" y="90" width="50" height="16" rx="4" fill="var(--card)" opacity=".5"/>
-      <rect x="180" y="16" width="130" height="176" rx="10" fill="rgba(255,255,255,.05)" stroke="var(--gold-vivid)" stroke-width="2"/>
-      <text x="192" y="40" font-size="13" fill="var(--gold-bright)">大きい文字</text>
-      <rect x="196" y="70" width="98" height="60" rx="8" fill="rgba(216,190,134,.15)"/>
-      <rect x="206" y="84" width="78" height="12" rx="4" fill="var(--gold-bright)"/>
-      <rect x="206" y="104" width="60" height="12" rx="4" fill="var(--gold-bright)" opacity=".7"/>
+      <rect x="60" y="90" width="50" height="16" rx="6" fill="var(--card)" opacity=".5"/>
+      <rect x="180" y="16" width="130" height="176" rx="14" fill="rgba(255,255,255,.05)" stroke="var(--violet-vivid)" stroke-width="2"/>
+      <text x="192" y="40" font-size="13" fill="var(--violet-bright)">大きい文字</text>
+      <rect x="196" y="70" width="98" height="60" rx="11" fill="rgba(183,166,238,.15)"/>
+      <rect x="206" y="84" width="78" height="12" rx="6" fill="var(--violet-bright)"/>
+      <rect x="206" y="104" width="60" height="12" rx="6" fill="var(--violet-bright)" opacity=".7"/>
     </svg>
     <figcaption>小さく<wbr>出さない。<wbr>大きく<wbr>出す。</figcaption>
   </figure>
@@ -241,11 +242,11 @@ svg text{font-family:var(--sans)}
       <title id="fig8-title">1行は14字まで・2行までを示す図。2本の下線つきの行があり、3行目には×印がついている</title>
       <text x="24" y="16" font-size="13" fill="var(--ink3)">1行目</text>
       <line x1="24" y1="26" x2="220" y2="26" stroke="var(--line2)" stroke-width="1.5"/>
-      <line x1="24" y1="30" x2="220" y2="30" stroke="var(--gold-vivid)" stroke-width="2"/>
+      <line x1="24" y1="30" x2="220" y2="30" stroke="var(--violet-vivid)" stroke-width="2"/>
       <text x="24" y="56" font-size="13" fill="var(--ink3)">2行目</text>
       <line x1="24" y1="66" x2="180" y2="66" stroke="var(--line2)" stroke-width="1.5"/>
-      <line x1="24" y1="70" x2="180" y2="70" stroke="var(--gold-vivid)" stroke-width="2"/>
-      <rect x="24" y="90" width="100" height="30" rx="4" fill="none" stroke="var(--line2)" stroke-width="1.5" opacity=".5"/>
+      <line x1="24" y1="70" x2="180" y2="70" stroke="var(--violet-vivid)" stroke-width="2"/>
+      <rect x="24" y="90" width="100" height="30" rx="6" fill="none" stroke="var(--line2)" stroke-width="1.5" opacity=".5"/>
       <line x1="30" y1="96" x2="118" y2="114" stroke="var(--ink3)" stroke-width="2"/>
       <line x1="118" y1="96" x2="30" y2="114" stroke="var(--ink3)" stroke-width="2"/>
       <text x="136" y="109" font-size="13" fill="var(--ink3)">3行目は×</text>
@@ -257,11 +258,11 @@ svg text{font-family:var(--sans)}
     <svg viewBox="0 0 330 100" role="img" aria-labelledby="fig9-title">
       <title id="fig9-title">太字と細字の見え方対比の図。左は太い文字ではっきり、右は細い文字でかすれて見えにくい様子</title>
       <text x="24" y="24" font-size="13" fill="var(--ink3)">太い</text>
-      <rect x="24" y="40" width="120" height="34" rx="4" fill="var(--navy-soft)"/>
-      <rect x="34" y="50" width="100" height="14" rx="3" fill="var(--navy-vivid)"/>
+      <rect x="24" y="40" width="120" height="34" rx="6" fill="var(--cyan-soft)"/>
+      <rect x="34" y="50" width="100" height="14" rx="4" fill="var(--cyan-vivid)"/>
       <text x="180" y="24" font-size="13" fill="var(--ink3)">細い</text>
-      <rect x="180" y="40" width="120" height="34" rx="4" fill="var(--navy-soft)" opacity=".3"/>
-      <rect x="190" y="55" width="100" height="4" rx="2" fill="var(--line2)"/>
+      <rect x="180" y="40" width="120" height="34" rx="6" fill="var(--cyan-soft)" opacity=".3"/>
+      <rect x="190" y="55" width="100" height="4" rx="3" fill="var(--line2)"/>
     </svg>
     <figcaption>細い<wbr>字は、<wbr>読まれない。</figcaption>
   </figure>
@@ -278,14 +279,14 @@ svg text{font-family:var(--sans)}
       <title id="fig10-title">上下に2本の帯を並べ、同じ位置で縦線がそろう同期を示す図。上が声、下が文字。そろった縦線が強調色</title>
       <text x="24" y="14" font-size="13" fill="var(--ink3)">声</text>
       <line x1="24" y1="34" x2="306" y2="34" stroke="var(--line2)" stroke-width="1.5"/>
-      <line x1="60" y1="26" x2="60" y2="42" stroke="var(--navy-vivid)" stroke-width="2"/>
-      <line x1="150" y1="26" x2="150" y2="42" stroke="var(--navy-vivid)" stroke-width="2"/>
-      <line x1="240" y1="26" x2="240" y2="42" stroke="var(--navy-vivid)" stroke-width="2"/>
+      <line x1="60" y1="26" x2="60" y2="42" stroke="var(--cyan-vivid)" stroke-width="2"/>
+      <line x1="150" y1="26" x2="150" y2="42" stroke="var(--cyan-vivid)" stroke-width="2"/>
+      <line x1="240" y1="26" x2="240" y2="42" stroke="var(--cyan-vivid)" stroke-width="2"/>
       <text x="24" y="68" font-size="13" fill="var(--ink3)">文字</text>
       <line x1="24" y1="94" x2="306" y2="94" stroke="var(--line2)" stroke-width="1.5"/>
-      <line x1="60" y1="86" x2="60" y2="102" stroke="var(--gold-vivid)" stroke-width="2.5"/>
-      <line x1="150" y1="86" x2="150" y2="102" stroke="var(--gold-vivid)" stroke-width="2.5"/>
-      <line x1="240" y1="86" x2="240" y2="102" stroke="var(--gold-vivid)" stroke-width="2.5"/>
+      <line x1="60" y1="86" x2="60" y2="102" stroke="var(--violet-vivid)" stroke-width="2.5"/>
+      <line x1="150" y1="86" x2="150" y2="102" stroke="var(--violet-vivid)" stroke-width="2.5"/>
+      <line x1="240" y1="86" x2="240" y2="102" stroke="var(--violet-vivid)" stroke-width="2.5"/>
     </svg>
     <figcaption>声と文字を、<wbr>ぴったり。</figcaption>
   </figure>
@@ -294,21 +295,21 @@ svg text{font-family:var(--sans)}
     <svg viewBox="0 0 330 130" role="img" aria-labelledby="fig11-title">
       <title id="fig11-title">横に等間隔のメモリを打ち、各メモリの上に変化を示す小さな縦線を立てた図。1本だけ強調色</title>
       <line x1="24" y1="70" x2="306" y2="70" stroke="var(--line2)" stroke-width="1.5"/>
-      <line x1="50" y1="46" x2="50" y2="70" stroke="var(--navy-vivid)" stroke-width="3" stroke-linecap="round"/>
-      <circle cx="50" cy="70" r="3" fill="var(--navy-vivid)"/>
+      <line x1="50" y1="46" x2="50" y2="70" stroke="var(--cyan-vivid)" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="50" cy="70" r="3" fill="var(--cyan-vivid)"/>
       <text x="50" y="92" text-anchor="middle" font-size="13" fill="var(--ink3)">2秒</text>
-      <line x1="94" y1="42" x2="94" y2="70" stroke="var(--gold-vivid)" stroke-width="3.5" stroke-linecap="round"/>
-      <circle cx="94" cy="70" r="3.5" fill="var(--gold-vivid)"/>
-      <text x="94" y="92" text-anchor="middle" font-size="13" fill="var(--gold-text)">4秒</text>
-      <line x1="138" y1="46" x2="138" y2="70" stroke="var(--navy-vivid)" stroke-width="3" stroke-linecap="round"/>
-      <circle cx="138" cy="70" r="3" fill="var(--navy-vivid)"/>
+      <line x1="94" y1="42" x2="94" y2="70" stroke="var(--violet-vivid)" stroke-width="3.5" stroke-linecap="round"/>
+      <circle cx="94" cy="70" r="3.5" fill="var(--violet-vivid)"/>
+      <text x="94" y="92" text-anchor="middle" font-size="13" fill="var(--violet-text)">4秒</text>
+      <line x1="138" y1="46" x2="138" y2="70" stroke="var(--cyan-vivid)" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="138" cy="70" r="3" fill="var(--cyan-vivid)"/>
       <text x="138" y="92" text-anchor="middle" font-size="13" fill="var(--ink3)">6秒</text>
-      <line x1="182" y1="46" x2="182" y2="70" stroke="var(--navy-vivid)" stroke-width="3" stroke-linecap="round" opacity=".8"/>
-      <circle cx="182" cy="70" r="3" fill="var(--navy-vivid)" opacity=".8"/>
-      <line x1="226" y1="46" x2="226" y2="70" stroke="var(--navy-vivid)" stroke-width="3" stroke-linecap="round"/>
-      <circle cx="226" cy="70" r="3" fill="var(--navy-vivid)"/>
-      <line x1="270" y1="46" x2="270" y2="70" stroke="var(--navy-vivid)" stroke-width="3" stroke-linecap="round" opacity=".8"/>
-      <circle cx="270" cy="70" r="3" fill="var(--navy-vivid)" opacity=".8"/>
+      <line x1="182" y1="46" x2="182" y2="70" stroke="var(--cyan-vivid)" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+      <circle cx="182" cy="70" r="3" fill="var(--cyan-vivid)" opacity=".8"/>
+      <line x1="226" y1="46" x2="226" y2="70" stroke="var(--cyan-vivid)" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="226" cy="70" r="3" fill="var(--cyan-vivid)"/>
+      <line x1="270" y1="46" x2="270" y2="70" stroke="var(--cyan-vivid)" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+      <circle cx="270" cy="70" r="3" fill="var(--cyan-vivid)" opacity=".8"/>
     </svg>
     <figcaption><span class="num">2〜3秒</span>ごとに、<wbr>ひと<wbr>変化。</figcaption>
   </figure>
@@ -316,14 +317,14 @@ svg text{font-family:var(--sans)}
     <svg viewBox="0 0 330 120" role="img" aria-labelledby="fig12-title">
       <title id="fig12-title">文字が1語ずつ現れる様子を3段の短い帯で示す図。1語→2語→3語と増えていく</title>
       <text x="24" y="20" font-size="13" fill="var(--ink3)">1語目</text>
-      <rect x="90" y="8" width="40" height="16" rx="4" fill="var(--navy-vivid)"/>
+      <rect x="90" y="8" width="40" height="16" rx="6" fill="var(--cyan-vivid)"/>
       <text x="24" y="60" font-size="13" fill="var(--ink3)">2語目</text>
-      <rect x="90" y="48" width="40" height="16" rx="4" fill="var(--navy-vivid)"/>
-      <rect x="134" y="48" width="40" height="16" rx="4" fill="var(--navy-vivid)" opacity=".7"/>
+      <rect x="90" y="48" width="40" height="16" rx="6" fill="var(--cyan-vivid)"/>
+      <rect x="134" y="48" width="40" height="16" rx="6" fill="var(--cyan-vivid)" opacity=".7"/>
       <text x="24" y="100" font-size="13" fill="var(--ink3)">3語目</text>
-      <rect x="90" y="88" width="40" height="16" rx="4" fill="var(--navy-vivid)"/>
-      <rect x="134" y="88" width="40" height="16" rx="4" fill="var(--navy-vivid)" opacity=".7"/>
-      <rect x="178" y="88" width="40" height="16" rx="4" fill="var(--gold-vivid)"/>
+      <rect x="90" y="88" width="40" height="16" rx="6" fill="var(--cyan-vivid)"/>
+      <rect x="134" y="88" width="40" height="16" rx="6" fill="var(--cyan-vivid)" opacity=".7"/>
+      <rect x="178" y="88" width="40" height="16" rx="6" fill="var(--violet-vivid)"/>
     </svg>
     <figcaption><span class="num">1語</span>ずつ<wbr>出すと、<wbr>目が<wbr>動く。</figcaption>
   </figure>
@@ -338,20 +339,20 @@ svg text{font-family:var(--sans)}
   <figure>
     <svg viewBox="0 0 330 210" role="img" aria-labelledby="fig13-title">
       <title id="fig13-title">左右対比の図。左は全部の言葉に強調がついてうるさく、右は1語だけ強調されていて見やすい</title>
-      <rect x="20" y="16" width="130" height="176" rx="10" fill="var(--card)" stroke="var(--line2)" stroke-width="1.5"/>
+      <rect x="20" y="16" width="130" height="176" rx="14" fill="var(--card)" stroke="var(--line2)" stroke-width="1.5"/>
       <text x="32" y="40" font-size="13" fill="var(--ink2)">全部強調</text>
-      <rect x="32" y="56" width="40" height="16" rx="3" fill="none" stroke="var(--navy-vivid)" stroke-width="1.5"/>
-      <rect x="78" y="56" width="40" height="16" rx="3" fill="none" stroke="var(--navy-vivid)" stroke-width="1.5"/>
-      <rect x="32" y="80" width="40" height="16" rx="3" fill="none" stroke="var(--navy-vivid)" stroke-width="1.5"/>
-      <rect x="78" y="80" width="40" height="16" rx="3" fill="none" stroke="var(--navy-vivid)" stroke-width="1.5"/>
-      <rect x="32" y="104" width="86" height="16" rx="3" fill="none" stroke="var(--navy-vivid)" stroke-width="1.5"/>
-      <rect x="180" y="16" width="130" height="176" rx="10" fill="var(--card)" stroke="var(--gold-vivid)" stroke-width="1.5"/>
+      <rect x="32" y="56" width="40" height="16" rx="4" fill="none" stroke="var(--cyan-vivid)" stroke-width="1.5"/>
+      <rect x="78" y="56" width="40" height="16" rx="4" fill="none" stroke="var(--cyan-vivid)" stroke-width="1.5"/>
+      <rect x="32" y="80" width="40" height="16" rx="4" fill="none" stroke="var(--cyan-vivid)" stroke-width="1.5"/>
+      <rect x="78" y="80" width="40" height="16" rx="4" fill="none" stroke="var(--cyan-vivid)" stroke-width="1.5"/>
+      <rect x="32" y="104" width="86" height="16" rx="4" fill="none" stroke="var(--cyan-vivid)" stroke-width="1.5"/>
+      <rect x="180" y="16" width="130" height="176" rx="14" fill="var(--card)" stroke="var(--violet-vivid)" stroke-width="1.5"/>
       <text x="192" y="40" font-size="13" fill="var(--ink2)">1語だけ強調</text>
-      <rect x="192" y="56" width="40" height="16" rx="3" fill="var(--line)"/>
-      <rect x="238" y="56" width="40" height="16" rx="3" fill="var(--gold-vivid)"/>
-      <rect x="192" y="80" width="40" height="16" rx="3" fill="var(--line)"/>
-      <rect x="238" y="80" width="40" height="16" rx="3" fill="var(--line)"/>
-      <rect x="192" y="104" width="86" height="16" rx="3" fill="var(--line)"/>
+      <rect x="192" y="56" width="40" height="16" rx="4" fill="var(--line)"/>
+      <rect x="238" y="56" width="40" height="16" rx="4" fill="var(--violet-vivid)"/>
+      <rect x="192" y="80" width="40" height="16" rx="4" fill="var(--line)"/>
+      <rect x="238" y="80" width="40" height="16" rx="4" fill="var(--line)"/>
+      <rect x="192" y="104" width="86" height="16" rx="4" fill="var(--line)"/>
     </svg>
     <figcaption>強調は、<span class="num">1語</span>だけ。</figcaption>
   </figure>
@@ -359,13 +360,13 @@ svg text{font-family:var(--sans)}
   <figure>
     <svg viewBox="0 0 330 100" role="img" aria-labelledby="fig14-title">
       <title id="fig14-title">1つの文の中でキーワード1語だけを強調色の下線で示す図。ここだけ、と小さく添えてある</title>
-      <rect x="24" y="40" width="40" height="16" rx="3" fill="var(--line)"/>
-      <rect x="68" y="40" width="50" height="16" rx="3" fill="var(--line)"/>
-      <rect x="122" y="40" width="60" height="16" rx="3" fill="var(--gold-soft)"/>
-      <line x1="122" y1="60" x2="182" y2="60" stroke="var(--gold-vivid)" stroke-width="2.5"/>
-      <rect x="186" y="40" width="40" height="16" rx="3" fill="var(--line)"/>
-      <rect x="230" y="40" width="50" height="16" rx="3" fill="var(--line)"/>
-      <text x="152" y="84" text-anchor="middle" font-size="13" font-weight="600" fill="var(--gold-text)">ここだけ</text>
+      <rect x="24" y="40" width="40" height="16" rx="4" fill="var(--line)"/>
+      <rect x="68" y="40" width="50" height="16" rx="4" fill="var(--line)"/>
+      <rect x="122" y="40" width="60" height="16" rx="4" fill="var(--violet-soft)"/>
+      <line x1="122" y1="60" x2="182" y2="60" stroke="var(--violet-vivid)" stroke-width="2.5"/>
+      <rect x="186" y="40" width="40" height="16" rx="4" fill="var(--line)"/>
+      <rect x="230" y="40" width="50" height="16" rx="4" fill="var(--line)"/>
+      <text x="152" y="84" text-anchor="middle" font-size="13" font-weight="600" fill="var(--violet-text)">ここだけ</text>
     </svg>
     <figcaption>いちばん<wbr>大事な、<span class="num">1語</span>に。</figcaption>
   </figure>
@@ -380,12 +381,12 @@ svg text{font-family:var(--sans)}
   <figure>
     <svg viewBox="0 0 330 150" role="img" aria-labelledby="fig15-title">
       <title id="fig15-title">明るい面に薄い文字が消えて見える様子と、その隣に帯を敷いた文字がくっきり見える様子の対比図</title>
-      <rect x="24" y="20" width="130" height="90" rx="8" fill="var(--paper)" stroke="var(--line2)" stroke-width="1.5"/>
-      <rect x="40" y="56" width="90" height="14" rx="4" fill="var(--card)" opacity=".4"/>
+      <rect x="24" y="20" width="130" height="90" rx="11" fill="var(--paper)" stroke="var(--line2)" stroke-width="1.5"/>
+      <rect x="40" y="56" width="90" height="14" rx="6" fill="var(--card)" opacity=".4"/>
       <text x="85" y="134" text-anchor="middle" font-size="13" fill="var(--ink3)">消えて見える</text>
-      <rect x="176" y="20" width="130" height="90" rx="8" fill="var(--paper)" stroke="var(--line2)" stroke-width="1.5"/>
-      <rect x="192" y="56" width="98" height="30" rx="4" fill="var(--navy-vivid)"/>
-      <rect x="200" y="64" width="80" height="14" rx="4" fill="var(--card)"/>
+      <rect x="176" y="20" width="130" height="90" rx="11" fill="var(--paper)" stroke="var(--line2)" stroke-width="1.5"/>
+      <rect x="192" y="56" width="98" height="30" rx="6" fill="var(--cyan-vivid)"/>
+      <rect x="200" y="64" width="80" height="14" rx="6" fill="var(--card)"/>
       <text x="241" y="134" text-anchor="middle" font-size="13" fill="var(--ink3)">帯でくっきり</text>
     </svg>
     <figcaption>帯を<wbr>敷くと、<wbr>消えない。</figcaption>
@@ -394,18 +395,18 @@ svg text{font-family:var(--sans)}
   <figure>
     <svg viewBox="0 0 330 280" role="img" aria-labelledby="fig16-title">
       <title id="fig16-title">3つの見せ方カードの図。帯・縁取り・背景を暗く、の3枚が並ぶ。1枚だけ強調色の枠</title>
-      <rect x="24" y="10" width="282" height="80" rx="8" fill="var(--card)" stroke="var(--line2)" stroke-width="1.5"/>
+      <rect x="24" y="10" width="282" height="80" rx="11" fill="var(--card)" stroke="var(--line2)" stroke-width="1.5"/>
       <text x="40" y="34" font-size="13" font-weight="600" fill="var(--ink)">帯</text>
-      <rect x="90" y="24" width="180" height="40" rx="6" fill="var(--paper)"/>
-      <rect x="106" y="36" width="120" height="16" rx="4" fill="var(--navy-vivid)"/>
-      <rect x="24" y="100" width="282" height="80" rx="8" fill="var(--card)" stroke="var(--line2)" stroke-width="1.5"/>
+      <rect x="90" y="24" width="180" height="40" rx="8" fill="var(--paper)"/>
+      <rect x="106" y="36" width="120" height="16" rx="6" fill="var(--cyan-vivid)"/>
+      <rect x="24" y="100" width="282" height="80" rx="11" fill="var(--card)" stroke="var(--line2)" stroke-width="1.5"/>
       <text x="40" y="124" font-size="13" font-weight="600" fill="var(--ink)">縁取り</text>
-      <rect x="90" y="114" width="180" height="40" rx="6" fill="var(--paper)"/>
-      <rect x="106" y="126" width="120" height="16" rx="4" fill="none" stroke="var(--navy-vivid)" stroke-width="2"/>
-      <rect x="24" y="190" width="282" height="80" rx="8" fill="var(--gold-soft)" stroke="var(--gold-vivid)" stroke-width="2"/>
-      <text x="40" y="214" font-size="13" font-weight="600" fill="var(--gold-text)">背景を暗く</text>
-      <rect x="90" y="226" width="180" height="34" rx="6" fill="var(--navy-deep)"/>
-      <rect x="106" y="235" width="120" height="16" rx="4" fill="var(--card)"/>
+      <rect x="90" y="114" width="180" height="40" rx="8" fill="var(--paper)"/>
+      <rect x="106" y="126" width="120" height="16" rx="6" fill="none" stroke="var(--cyan-vivid)" stroke-width="2"/>
+      <rect x="24" y="190" width="282" height="80" rx="11" fill="var(--violet-soft)" stroke="var(--violet-vivid)" stroke-width="2"/>
+      <text x="40" y="214" font-size="13" font-weight="600" fill="var(--violet-text)">背景を暗く</text>
+      <rect x="90" y="226" width="180" height="34" rx="8" fill="var(--violet-deep)"/>
+      <rect x="106" y="235" width="120" height="16" rx="6" fill="var(--card)"/>
     </svg>
     <figcaption>帯・縁・暗く、<wbr>から<span class="num">1つ</span>。</figcaption>
   </figure>
@@ -420,13 +421,13 @@ svg text{font-family:var(--sans)}
   <figure>
     <svg viewBox="0 0 330 260" role="img" aria-labelledby="fig17-title">
       <title id="fig17-title">縦型フレームを2層で示す図。上に大きな見出しテロップ、下に小さめの字幕。見出しの枠が強調色</title>
-      <rect x="105" y="14" width="120" height="230" rx="16" fill="none" stroke="var(--line2)" stroke-width="2"/>
-      <rect x="117" y="40" width="96" height="70" rx="8" fill="var(--gold-soft)" stroke="var(--gold-vivid)" stroke-width="2"/>
-      <rect x="129" y="58" width="72" height="10" rx="4" fill="var(--gold-text)" opacity=".8"/>
-      <rect x="129" y="76" width="56" height="10" rx="4" fill="var(--gold-text)" opacity=".6"/>
-      <text x="165" y="134" text-anchor="middle" font-size="13" font-weight="600" fill="var(--gold-text)">見出し</text>
-      <rect x="129" y="180" width="72" height="30" rx="6" fill="var(--card)" stroke="var(--line2)" stroke-width="1.5"/>
-      <rect x="135" y="190" width="60" height="8" rx="3" fill="var(--ink3)" opacity=".6"/>
+      <rect x="105" y="14" width="120" height="230" rx="20" fill="none" stroke="var(--line2)" stroke-width="2"/>
+      <rect x="117" y="40" width="96" height="70" rx="11" fill="var(--violet-soft)" stroke="var(--violet-vivid)" stroke-width="2"/>
+      <rect x="129" y="58" width="72" height="10" rx="6" fill="var(--violet-text)" opacity=".8"/>
+      <rect x="129" y="76" width="56" height="10" rx="6" fill="var(--violet-text)" opacity=".6"/>
+      <text x="165" y="134" text-anchor="middle" font-size="13" font-weight="600" fill="var(--violet-text)">見出し</text>
+      <rect x="129" y="180" width="72" height="30" rx="8" fill="var(--card)" stroke="var(--line2)" stroke-width="1.5"/>
+      <rect x="135" y="190" width="60" height="8" rx="4" fill="var(--ink3)" opacity=".6"/>
       <text x="165" y="234" text-anchor="middle" font-size="13" fill="var(--ink3)">字幕</text>
     </svg>
     <figcaption>見出しで<wbr>導き、<wbr>字幕で<wbr>補う。</figcaption>
@@ -442,29 +443,29 @@ svg text{font-family:var(--sans)}
   <figure>
     <svg viewBox="0 0 330 300" role="img" aria-labelledby="fig18-title">
       <title id="fig18-title">NGリスト5項目の図。文字が細い、文字が小さい、大事な文字を下に置く、詰め込みすぎ、背景に埋もれる、の5行が並び、各行の左に強調色の×印がある</title>
-      <rect x="24" y="10" width="22" height="22" rx="5" fill="var(--gold-soft)" stroke="var(--gold-vivid)" stroke-width="1.5"/>
-      <line x1="29" y1="15" x2="41" y2="27" stroke="var(--gold-vivid)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="41" y1="15" x2="29" y2="27" stroke="var(--gold-vivid)" stroke-width="2" stroke-linecap="round"/>
+      <rect x="24" y="10" width="22" height="22" rx="7" fill="var(--violet-soft)" stroke="var(--violet-vivid)" stroke-width="1.5"/>
+      <line x1="29" y1="15" x2="41" y2="27" stroke="var(--violet-vivid)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="41" y1="15" x2="29" y2="27" stroke="var(--violet-vivid)" stroke-width="2" stroke-linecap="round"/>
       <text x="56" y="24" font-size="13" fill="var(--ink)">文字が細い。</text>
       <text x="56" y="40" font-size="13" fill="var(--ink)">太いゴシックに。</text>
-      <rect x="24" y="70" width="22" height="22" rx="5" fill="var(--gold-soft)" stroke="var(--gold-vivid)" stroke-width="1.5"/>
-      <line x1="29" y1="75" x2="41" y2="87" stroke="var(--gold-vivid)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="41" y1="75" x2="29" y2="87" stroke="var(--gold-vivid)" stroke-width="2" stroke-linecap="round"/>
+      <rect x="24" y="70" width="22" height="22" rx="7" fill="var(--violet-soft)" stroke="var(--violet-vivid)" stroke-width="1.5"/>
+      <line x1="29" y1="75" x2="41" y2="87" stroke="var(--violet-vivid)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="41" y1="75" x2="29" y2="87" stroke="var(--violet-vivid)" stroke-width="2" stroke-linecap="round"/>
       <text x="56" y="84" font-size="13" fill="var(--ink)">文字が小さい。</text>
       <text x="56" y="100" font-size="13" fill="var(--ink)">大きくする。</text>
-      <rect x="24" y="130" width="22" height="22" rx="5" fill="var(--gold-soft)" stroke="var(--gold-vivid)" stroke-width="1.5"/>
-      <line x1="29" y1="135" x2="41" y2="147" stroke="var(--gold-vivid)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="41" y1="135" x2="29" y2="147" stroke="var(--gold-vivid)" stroke-width="2" stroke-linecap="round"/>
+      <rect x="24" y="130" width="22" height="22" rx="7" fill="var(--violet-soft)" stroke="var(--violet-vivid)" stroke-width="1.5"/>
+      <line x1="29" y1="135" x2="41" y2="147" stroke="var(--violet-vivid)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="41" y1="135" x2="29" y2="147" stroke="var(--violet-vivid)" stroke-width="2" stroke-linecap="round"/>
       <text x="56" y="144" font-size="13" fill="var(--ink)">大事な文字を下に</text>
       <text x="56" y="160" font-size="13" fill="var(--ink)">置く。中央〜上へ。</text>
-      <rect x="24" y="190" width="22" height="22" rx="5" fill="var(--gold-soft)" stroke="var(--gold-vivid)" stroke-width="1.5"/>
-      <line x1="29" y1="195" x2="41" y2="207" stroke="var(--gold-vivid)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="41" y1="195" x2="29" y2="207" stroke="var(--gold-vivid)" stroke-width="2" stroke-linecap="round"/>
+      <rect x="24" y="190" width="22" height="22" rx="7" fill="var(--violet-soft)" stroke="var(--violet-vivid)" stroke-width="1.5"/>
+      <line x1="29" y1="195" x2="41" y2="207" stroke="var(--violet-vivid)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="41" y1="195" x2="29" y2="207" stroke="var(--violet-vivid)" stroke-width="2" stroke-linecap="round"/>
       <text x="56" y="204" font-size="13" fill="var(--ink)">1画面に詰め込み</text>
       <text x="56" y="220" font-size="13" fill="var(--ink)">すぎ。2行までに。</text>
-      <rect x="24" y="250" width="22" height="22" rx="5" fill="var(--gold-soft)" stroke="var(--gold-vivid)" stroke-width="1.5"/>
-      <line x1="29" y1="255" x2="41" y2="267" stroke="var(--gold-vivid)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="41" y1="255" x2="29" y2="267" stroke="var(--gold-vivid)" stroke-width="2" stroke-linecap="round"/>
+      <rect x="24" y="250" width="22" height="22" rx="7" fill="var(--violet-soft)" stroke="var(--violet-vivid)" stroke-width="1.5"/>
+      <line x1="29" y1="255" x2="41" y2="267" stroke="var(--violet-vivid)" stroke-width="2" stroke-linecap="round"/>
+      <line x1="41" y1="255" x2="29" y2="267" stroke="var(--violet-vivid)" stroke-width="2" stroke-linecap="round"/>
       <text x="56" y="264" font-size="13" fill="var(--ink)">背景に埋もれる。</text>
       <text x="56" y="280" font-size="13" fill="var(--ink)">帯か縁取りを。</text>
     </svg>
@@ -482,9 +483,9 @@ svg text{font-family:var(--sans)}
   <figure class="prompt-figure">
     <svg viewBox="0 0 330 34" role="img" aria-labelledby="fig19-title">
       <title id="fig19-title">コピペ用のプロンプトの型枠を示す装飾的な角の飾り線の図</title>
-      <path d="M20,26 V12 H34" fill="none" stroke="var(--gold-vivid)" stroke-width="2" stroke-linecap="round"/>
-      <path d="M310,26 V12 H296" fill="none" stroke="var(--gold-vivid)" stroke-width="2" stroke-linecap="round"/>
-      <text x="165" y="21" text-anchor="middle" font-size="13" font-weight="600" fill="var(--gold-text)">コピペ用プロンプト</text>
+      <path d="M20,26 V12 H34" fill="none" stroke="var(--violet-vivid)" stroke-width="2" stroke-linecap="round"/>
+      <path d="M310,26 V12 H296" fill="none" stroke="var(--violet-vivid)" stroke-width="2" stroke-linecap="round"/>
+      <text x="165" y="21" text-anchor="middle" font-size="13" font-weight="600" fill="var(--violet-text)">コピペ用プロンプト</text>
     </svg>
     <div class="prompt-frame">
       <p class="prompt-label">この文をそのまま貼ります</p>
@@ -524,16 +525,16 @@ svg text{font-family:var(--sans)}
     <svg viewBox="0 0 330 140" role="img" aria-labelledby="fig20-title">
       <title id="fig20-title">スピーカーに×印でミュートを示し、矢印で縦フレームを通しで見て、意味が通るかを確認する流れの図</title>
       <path d="M40,50 A16,16 0 0 1 40,74" fill="none" stroke="var(--ink3)" stroke-width="2"/>
-      <circle cx="34" cy="62" r="4" fill="var(--navy-vivid)"/>
-      <line x1="60" y1="50" x2="76" y2="74" stroke="var(--gold-vivid)" stroke-width="2.5" stroke-linecap="round"/>
-      <line x1="76" y1="50" x2="60" y2="74" stroke="var(--gold-vivid)" stroke-width="2.5" stroke-linecap="round"/>
+      <circle cx="34" cy="62" r="4" fill="var(--cyan-vivid)"/>
+      <line x1="60" y1="50" x2="76" y2="74" stroke="var(--violet-vivid)" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="76" y1="50" x2="60" y2="74" stroke="var(--violet-vivid)" stroke-width="2.5" stroke-linecap="round"/>
       <line x1="96" y1="62" x2="120" y2="62" stroke="var(--ink3)" stroke-width="2" stroke-linecap="round"/>
       <path d="M114,56 L122,62 L114,68 Z" fill="var(--ink3)"/>
-      <rect x="140" y="34" width="56" height="56" rx="8" fill="none" stroke="var(--line2)" stroke-width="1.5"/>
+      <rect x="140" y="34" width="56" height="56" rx="11" fill="none" stroke="var(--line2)" stroke-width="1.5"/>
       <line x1="206" y1="62" x2="230" y2="62" stroke="var(--ink3)" stroke-width="2" stroke-linecap="round"/>
       <path d="M224,56 L232,62 L224,68 Z" fill="var(--ink3)"/>
-      <rect x="250" y="40" width="56" height="44" rx="8" fill="var(--gold-soft)" stroke="var(--gold-vivid)" stroke-width="1.5"/>
-      <text x="278" y="66" text-anchor="middle" font-size="13" font-weight="600" fill="var(--gold-text)">通る？</text>
+      <rect x="250" y="40" width="56" height="44" rx="11" fill="var(--violet-soft)" stroke="var(--violet-vivid)" stroke-width="1.5"/>
+      <text x="278" y="66" text-anchor="middle" font-size="13" font-weight="600" fill="var(--violet-text)">通る？</text>
     </svg>
     <figcaption>音なしで、<wbr>通しで<wbr>見る。</figcaption>
   </figure>
@@ -541,24 +542,24 @@ svg text{font-family:var(--sans)}
   <figure>
     <svg viewBox="0 0 330 300" role="img" aria-labelledby="fig21-title">
       <title id="fig21-title">投稿前チェックボックス風リストの図。5項目が並び、各行の左にチェック枠、通ったものは強調色のチェック線が入っている</title>
-      <rect x="24" y="10" width="22" height="22" rx="5" fill="var(--gold-soft)" stroke="var(--gold-vivid)" stroke-width="1.5"/>
-      <path d="M29,21 L35,27 L42,15" fill="none" stroke="var(--gold-vivid)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="24" y="10" width="22" height="22" rx="7" fill="var(--violet-soft)" stroke="var(--violet-vivid)" stroke-width="1.5"/>
+      <path d="M29,21 L35,27 L42,15" fill="none" stroke="var(--violet-vivid)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
       <text x="56" y="24" font-size="13" fill="var(--ink)">最初の1枚に、強い</text>
       <text x="56" y="40" font-size="13" fill="var(--ink)">一言があるか。</text>
-      <rect x="24" y="66" width="22" height="22" rx="5" fill="var(--gold-soft)" stroke="var(--gold-vivid)" stroke-width="1.5"/>
-      <path d="M29,77 L35,83 L42,71" fill="none" stroke="var(--gold-vivid)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="24" y="66" width="22" height="22" rx="7" fill="var(--violet-soft)" stroke="var(--violet-vivid)" stroke-width="1.5"/>
+      <path d="M29,77 L35,83 L42,71" fill="none" stroke="var(--violet-vivid)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
       <text x="56" y="80" font-size="13" fill="var(--ink)">大事な文字が、</text>
       <text x="56" y="96" font-size="13" fill="var(--ink)">隠れていないか。</text>
-      <rect x="24" y="122" width="22" height="22" rx="5" fill="var(--gold-soft)" stroke="var(--gold-vivid)" stroke-width="1.5"/>
-      <path d="M29,133 L35,139 L42,127" fill="none" stroke="var(--gold-vivid)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="24" y="122" width="22" height="22" rx="7" fill="var(--violet-soft)" stroke="var(--violet-vivid)" stroke-width="1.5"/>
+      <path d="M29,133 L35,139 L42,127" fill="none" stroke="var(--violet-vivid)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
       <text x="56" y="136" font-size="13" fill="var(--ink)">文字は、太く</text>
       <text x="56" y="152" font-size="13" fill="var(--ink)">大きいか。</text>
-      <rect x="24" y="178" width="22" height="22" rx="5" fill="var(--gold-soft)" stroke="var(--gold-vivid)" stroke-width="1.5"/>
-      <path d="M29,189 L35,195 L42,183" fill="none" stroke="var(--gold-vivid)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="24" y="178" width="22" height="22" rx="7" fill="var(--violet-soft)" stroke="var(--violet-vivid)" stroke-width="1.5"/>
+      <path d="M29,189 L35,195 L42,183" fill="none" stroke="var(--violet-vivid)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
       <text x="56" y="192" font-size="13" fill="var(--ink)">強調は、1語に</text>
       <text x="56" y="208" font-size="13" fill="var(--ink)">絞れているか。</text>
-      <rect x="24" y="234" width="22" height="22" rx="5" fill="var(--gold-soft)" stroke="var(--gold-vivid)" stroke-width="1.5"/>
-      <path d="M29,245 L35,251 L42,239" fill="none" stroke="var(--gold-vivid)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="24" y="234" width="22" height="22" rx="7" fill="var(--violet-soft)" stroke="var(--violet-vivid)" stroke-width="1.5"/>
+      <path d="M29,245 L35,251 L42,239" fill="none" stroke="var(--violet-vivid)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
       <text x="56" y="248" font-size="13" fill="var(--ink)">音を消しても、</text>
       <text x="56" y="264" font-size="13" fill="var(--ink)">意味が通るか。</text>
     </svg>
@@ -576,10 +577,11 @@ svg text{font-family:var(--sans)}
   <figure>
     <svg viewBox="0 0 330 170" role="img" aria-labelledby="fig22-title">
       <title id="fig22-title">暗地に、縦型フレームの中央で光る大きな文字の塊を示す図。見せ方が決まった動画の象徴。強調色の縁</title>
-      <rect x="115" y="14" width="100" height="140" rx="14" fill="none" stroke="var(--card)" stroke-opacity=".25" stroke-width="2"/>
-      <rect x="130" y="60" width="70" height="50" rx="8" fill="rgba(216,190,134,.12)" stroke="var(--gold-bright)" stroke-width="2"/>
-      <rect x="140" y="74" width="50" height="10" rx="4" fill="var(--card)"/>
-      <rect x="140" y="90" width="36" height="10" rx="4" fill="var(--gold-bright)"/>
+      <rect x="107" y="22" width="100" height="140" rx="18" fill="none" stroke="var(--cyan-deep)" stroke-opacity=".6" stroke-width="2"/>
+      <rect x="115" y="14" width="100" height="140" rx="18" fill="none" stroke="var(--card)" stroke-opacity=".25" stroke-width="2"/>
+      <rect x="130" y="60" width="70" height="50" rx="11" fill="rgba(183,166,238,.12)" stroke="var(--violet-bright)" stroke-width="2"/>
+      <rect x="140" y="74" width="50" height="10" rx="6" fill="var(--card)"/>
+      <rect x="140" y="90" width="36" height="10" rx="6" fill="var(--violet-bright)"/>
     </svg>
     <figcaption>見せ方で、<wbr>差がつく。</figcaption>
   </figure>
