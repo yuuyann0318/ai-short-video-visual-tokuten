@@ -6,596 +6,659 @@
 <title>音がなくても伝わる ショート動画 見せ方テンプレート集</title>
 <style>
 :root{
-  --paper:#F7F7FB;
-  --column:#FCFCFE;
+  --paper:#F7F7F5;
+  --column:#FBFBFA;
   --card:#FFFFFF;
-  --line:#E3E3EE;
-  --line2:#CFCFE0;
-  --ink:#191922;
-  --ink2:#56555F;
-  --ink3:#6D6C76;
-  --violet-deep:#2E1A5E;
-  --violet-vivid:#6C3FD8;
-  --violet-text:#4B2FA6;
-  --violet-soft:#EEEAFA;
-  --violet-bright:#B7A6EE;
-  --cyan-deep:#0C3E52;
-  --cyan-vivid:#1E8FB4;
-  --cyan-text:#146880;
-  --cyan-soft:#E4F3F8;
-  --cyan-bright:#8FD0E2;
+  --line:#E4E3DE;
+  --line2:#CFCEC7;
+  --ink:#111318;
+  --ink2:#48474F;
+  --ink3:#67666F;
+  --cobalt-deep:#0F2450;
+  --cobalt-vivid:#2451B3;
+  --cobalt-text:#1B3E8F;
+  --cobalt-soft:#E8EEFA;
+  --cobalt-bright:#9CB4E8;
+  --sand-deep:#4A3A1E;
+  --sand-vivid:#D9C7A7;
+  --sand-text:#7A5C2A;
+  --sand-soft:#F6F0E2;
+  --sand-bright:#EFE3C8;
   --sans:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic Medium",Meiryo,system-ui,sans-serif;
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-weight:400;font-size:15px;line-height:1.95;letter-spacing:.02em;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;word-break:keep-all;overflow-wrap:break-word;font-feature-settings:"palt" 1}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-weight:400;font-size:15px;line-height:1.9;letter-spacing:.01em;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;word-break:keep-all;overflow-wrap:break-word;font-feature-settings:"palt" 1}
 svg{max-width:100%;height:auto;display:block}
-.page{max-width:452px;margin:0 auto;background:var(--column);overflow:hidden;border-radius:26px;box-shadow:0 32px 70px -34px rgba(46,26,94,.38)}
-.progress{position:fixed;top:0;left:0;height:2px;width:0%;background:linear-gradient(90deg,var(--cyan-vivid),var(--violet-vivid));z-index:50;transition:width .12s linear}
-.block{padding:60px 30px}
-.divider{height:1px;background:var(--line);margin:0 30px}
-.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:12px;font-weight:600;letter-spacing:.22em;color:var(--violet-text);margin:0 0 18px}
-.eyebrow::before{content:"";width:22px;height:1px;background:var(--violet-text);opacity:.8}
-.dark .eyebrow{color:var(--violet-bright)}
-.dark .eyebrow::before{background:var(--violet-bright)}
-h1,h2,h3{margin:0;font-weight:600;letter-spacing:.01em;font-feature-settings:"palt" 1}
-.h1{font-size:30px;line-height:1.42;color:var(--card)}
-.h2{font-size:22px;line-height:1.5;color:var(--ink)}
-.h3{font-size:16px;line-height:1.7;font-weight:600;color:var(--ink);margin-top:24px}
-.dark .h2{color:var(--card)}
-p{margin:0}
-.lead{font-size:15px;color:var(--ink2);line-height:1.95}
-.dark .lead{color:var(--card);opacity:.92}
-.fine{font-size:12.5px;color:var(--ink2);line-height:1.85;letter-spacing:.03em}
-.dark .fine{color:var(--violet-bright);opacity:.9}
-.num{font-weight:600;white-space:nowrap}
-.nowrap{white-space:nowrap}
-strong{font-weight:600;color:var(--ink)}
-.dark strong{color:var(--card)}
-.stack{margin-top:18px}
-.stack p{margin:0;font-size:15px;color:var(--ink);line-height:1.95}
-.stack p+p{margin-top:14px}
-.stack .fine{margin-top:14px}
-.dark .stack p{color:var(--card);opacity:.92}
-figure{margin:26px 0 0}
-section>figure:first-of-type{margin-top:26px}
-figcaption{margin-top:12px;font-size:12.5px;color:var(--ink2);text-align:center;line-height:1.7}
-.dark figcaption{color:var(--violet-bright);opacity:.9}
+.wrap{max-width:480px;margin:0 auto;background:var(--paper);overflow:hidden}
+.progress{position:fixed;top:0;left:0;height:2px;width:0%;background:var(--cobalt-vivid);z-index:50;transition:width .12s linear}
+
+/* ---- 章扉バンド（黒フルブリード・白抜き大数字）---- */
+.dark{background:var(--ink)}
+.band{position:relative;padding:58px 26px 38px 30px;overflow:hidden}
+.band-no{position:absolute;top:14px;right:20px;font-size:84px;font-weight:700;line-height:.8;color:var(--card);opacity:.13;letter-spacing:-.02em;font-feature-settings:"palt" 0}
+.band-eyebrow{display:block;font-size:12px;font-weight:600;letter-spacing:.26em;color:var(--sand-bright);margin:0 0 16px}
+.band-eyebrow.c-cobalt{color:var(--cobalt-bright)}
+.band-rule{width:36px;height:2px;background:var(--sand-vivid);margin:0 0 18px;border:0}
+.band-rule.c-cobalt{background:var(--cobalt-vivid)}
+.band-title{margin:0;font-size:25px;font-weight:700;line-height:1.55;color:var(--card);letter-spacing:.01em;position:relative}
+
+/* ---- 本文プレート ---- */
+.plate{background:var(--card);padding:34px 28px 6px}
+.plate-alt{background:var(--paper)}
+.lead{margin:0;font-size:15px;color:var(--ink2);line-height:1.9}
+.lead+.lead{margin-top:16px}
+.stack{margin-top:0}
+figure{margin:28px 0 0}
+figcaption{margin-top:12px;font-size:12.5px;color:var(--ink3);text-align:center;line-height:1.7}
+.dark figcaption,.cover figcaption,.first figcaption,.outro figcaption{color:var(--sand-bright);opacity:.92}
 svg text{font-family:var(--sans)}
-.block.dark{background:radial-gradient(circle at 1px 1px,rgba(255,255,255,.07) 1px,transparent 1.6px) 0 0/20px 20px,var(--violet-deep)}
+section{position:relative}
+.foot-space{height:6px}
 
-/* cover / outro / first（暗地・3箇所のみ＝スマホ画面のステージ。丸み大きめ＋点グリッドで「画面」を示す） */
-.cover{background:radial-gradient(circle at 1px 1px,rgba(255,255,255,.07) 1px,transparent 1.6px) 0 0/20px 20px,var(--violet-deep);padding:52px 30px 48px;position:relative;border-radius:0 0 30px 30px}
-.badge{display:inline-flex;align-items:center;font-size:12.5px;font-weight:600;letter-spacing:.06em;padding:6px 15px;border-radius:24px;background:rgba(255,255,255,.1);color:var(--violet-bright);border:1px solid rgba(183,166,238,.35)}
-.cover-h1{margin-top:18px}
-.cover-sub{margin-top:14px;font-size:17px;font-weight:600;line-height:1.7;color:var(--violet-bright)}
-.cover-lead{margin-top:24px;display:flex;flex-direction:column;gap:12px}
+/* ---- 表紙（暗地・全体）---- */
+.cover{padding:56px 30px 46px}
+.cover-badge{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.14em;padding:7px 14px;border:1px solid var(--sand-vivid);color:var(--sand-bright)}
+.cover-h1{margin:26px 0 0;font-size:31px;font-weight:700;line-height:1.5;color:var(--card);letter-spacing:.01em}
+.cover-sub{margin:16px 0 0;font-size:16px;font-weight:600;line-height:1.75;color:var(--cobalt-bright)}
+.cover-rule{width:44px;height:2px;background:var(--cobalt-vivid);margin:22px 0 0;border:0}
+.cover-lead{margin:20px 0 0;display:flex;flex-direction:column;gap:12px;padding:0;list-style:none}
 .cover-lead-item{display:flex;gap:10px;align-items:flex-start}
-.cover-lead-mark{flex:0 0 20px;width:20px;height:20px;border-radius:50%;background:var(--cyan-vivid);border:1px solid rgba(183,166,238,.5);display:flex;align-items:center;justify-content:center;margin-top:2px}
-.cover-lead-text{font-size:14px;line-height:1.75;color:var(--card)}
-.cover-meta{margin-top:26px;display:flex;flex-direction:column;gap:8px}
-.cover-meta-row{display:flex;gap:10px;padding:11px 13px;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12)}
-.cover-meta-k{flex:0 0 76px;font-size:12px;color:var(--violet-bright);opacity:.85;letter-spacing:.04em;padding-top:1px}
-.cover-meta-v{font-size:13.5px;color:var(--card);line-height:1.6}
-.cover-art{margin-top:28px}
+.cover-lead-mark{flex:0 0 18px;width:18px;height:18px;border:1px solid var(--sand-vivid);display:flex;align-items:center;justify-content:center;margin-top:2px}
+.cover-lead-text{font-size:13.5px;line-height:1.8;color:var(--card);opacity:.94}
+.cover-meta{margin-top:24px;display:flex;gap:10px;border-top:1px solid rgba(255,255,255,.16);padding-top:16px}
+.cover-meta-item{flex:1;min-width:0}
+.cover-meta-k{display:block;font-size:12px;color:var(--sand-bright);opacity:.85;letter-spacing:.06em;margin-bottom:5px}
+.cover-meta-v{font-size:13.5px;color:var(--card)}
 
-.outro{background:radial-gradient(circle at 1px 1px,rgba(255,255,255,.07) 1px,transparent 1.6px) 0 0/20px 20px,var(--violet-deep);padding:60px 30px 0;border-radius:30px 30px 0 0}
-.foot-divider{margin-top:30px;height:1px;background:var(--violet-bright);opacity:.22}
-.foot{padding:22px 0 40px}
-.foot p{font-size:12.5px;color:var(--violet-bright);opacity:.8;line-height:1.9;letter-spacing:.03em}
+/* ---- 最初の1枚（暗地・クライマックス）---- */
+.first{padding:0}
+.first .band{padding-bottom:8px}
 
-/* prompt（コピペ素材） */
-.prompt-figure{margin-top:26px}
-.prompt-frame{border-radius:16px 16px 0 0;overflow:hidden;box-shadow:0 14px 30px -20px rgba(46,26,94,.3)}
-.prompt-label{padding:14px 18px 0;font-size:12.5px;font-weight:600;color:var(--violet-text);letter-spacing:.06em;background:var(--violet-soft);margin:0}
-.prompt-body{margin:0;padding:14px 18px 18px;background:var(--violet-soft);font-size:13px;line-height:1.9;color:var(--ink2);white-space:pre-wrap;font-family:var(--sans);border-left:3px solid var(--violet-vivid);border-radius:0 0 14px 14px}
+/* ---- おわりに（暗地）---- */
+.outro{padding:0}
+.outro .band{padding-bottom:10px}
+.outro-plate{padding:30px 28px 40px}
+.cta{margin-top:30px;text-align:center;border-top:1px solid rgba(255,255,255,.14);padding-top:32px}
+.cta-eyebrow{display:block;font-size:12px;font-weight:600;letter-spacing:.22em;color:var(--cobalt-bright);margin-bottom:16px}
+.cta-link{display:inline-block;padding:15px 30px;border:1px solid var(--card);color:var(--card);font-size:14px;font-weight:700;letter-spacing:.06em;text-decoration:none}
+.cta-handle{margin:14px 0 0;font-size:12.5px;color:var(--sand-bright);opacity:.9}
+.foot{padding:26px 28px 40px;text-align:center}
+.foot p{margin:0;font-size:12px;color:var(--ink3);letter-spacing:.04em}
+.dark ~ .foot p, .outro-foot p{color:var(--sand-bright);opacity:.75}
 
-/* howto（プロンプトの使い方カード） */
-.howto{margin-top:22px;padding:16px 17px;border-radius:18px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--violet-vivid);box-shadow:0 16px 34px -24px rgba(46,26,94,.28)}
-.howto-steps{margin:12px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
-.howto-steps li{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;color:var(--ink);line-height:1.8}
+/* ---- 比較・チップ・表 系の視覚コンポーネント ---- */
+.pair{display:flex;gap:12px;margin-top:22px}
+.pair>div{flex:1;min-width:0;border:1px solid var(--line2);padding:14px 12px}
+.pair-label{display:block;font-size:12px;font-weight:600;letter-spacing:.12em;color:var(--ink3);margin-bottom:10px}
+.pair .is-good{border-color:var(--cobalt-vivid)}
+.pair .is-good .pair-label{color:var(--cobalt-text)}
+.pair .is-bad{border-color:var(--line2);background:var(--paper)}
+
+.chipgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:20px}
+.chip{border:1px solid var(--line2);padding:11px 10px;text-align:center;font-size:12.5px;color:var(--ink);line-height:1.6}
+.chip strong{display:block;font-size:15px;color:var(--cobalt-text);margin-bottom:3px}
+
+.rows{margin-top:20px;border-top:1px solid var(--line2)}
+.rows .row{display:flex;gap:12px;align-items:flex-start;padding:14px 0;border-bottom:1px solid var(--line)}
+.rows .row-n{flex:0 0 22px;font-size:12px;font-weight:700;color:var(--sand-text)}
+.rows .row-t{flex:1;min-width:0;font-size:13.5px;color:var(--ink2);line-height:1.8}
+
+.prompt-box{margin-top:24px;border:1px solid var(--ink);background:var(--ink)}
+.prompt-head{display:flex;align-items:center;gap:8px;padding:14px 16px;border-bottom:1px solid rgba(255,255,255,.15)}
+.prompt-head-label{font-size:12px;font-weight:600;letter-spacing:.14em;color:var(--sand-bright)}
+.prompt-body{margin:0;padding:16px;font-size:12.5px;line-height:1.95;color:var(--card);opacity:.92;white-space:pre-wrap;font-family:var(--sans)}
+.prompt-ph{color:var(--cobalt-bright)}
+
+.howto{margin-top:22px;border-left:3px solid var(--cobalt-vivid);padding:16px 16px 16px 18px;background:var(--cobalt-soft)}
+.howto-title{margin:0 0 12px;font-size:13.5px;font-weight:700;color:var(--cobalt-text)}
+.howto-steps{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:9px}
+.howto-steps li{display:flex;gap:9px;align-items:flex-start;font-size:13px;color:var(--ink2);line-height:1.8}
+.howto-n{flex:0 0 18px;font-size:12px;font-weight:700;color:var(--cobalt-text)}
 .howto-steps li>span:last-child{flex:1;min-width:0}
-.howto-n{flex:0 0 20px;width:20px;height:20px;border-radius:50%;background:var(--violet-soft);border:1px solid var(--violet-vivid);color:var(--violet-text);font-size:12px;font-weight:600;display:flex;align-items:center;justify-content:center;margin-top:3px}
 
-.reveal{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
+.divider{height:1px;background:var(--line)}
+.num{font-weight:700;white-space:nowrap}
+.nowrap{white-space:nowrap}
+strong{font-weight:700;color:var(--ink)}
+
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
 .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion: reduce){.reveal{opacity:1;transform:none;transition:none}.progress{transition:none}}
 </style>
 </head>
 <body>
 <div class="progress" id="progress"></div>
-<main class="page">
+<div class="wrap">
 
-<header id="cover" class="cover dark">
-  <span class="badge">無料特典</span>
-  <h1 class="h1 cover-h1">音がなくても<wbr>伝わる<br><span class="nowrap">ショート動画</span><br>見せ方<wbr>テンプレート集</h1>
+<section id="cover" class="cover dark">
+  <span class="cover-badge">無料特典</span>
+  <h1 class="cover-h1">音がなくても<wbr>伝わる<br><span class="nowrap">ショート動画</span><br>見せ方<wbr>テンプレート集</h1>
   <p class="cover-sub">音を<wbr>消しても、<wbr>意味が<wbr>通る。</p>
-  <div class="cover-lead">
-    <div class="cover-lead-item"><span class="cover-lead-mark" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 11 11"><path d="M2,5.5 L4.5,8 L9,2.5" fill="none" stroke="var(--card)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="cover-lead-text">音なしでも<wbr>伝わる、<wbr>テロップの<wbr>作り方が<wbr>分かります。</span></div>
-    <div class="cover-lead-item"><span class="cover-lead-mark" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 11 11"><path d="M2,5.5 L4.5,8 L9,2.5" fill="none" stroke="var(--card)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="cover-lead-text">最初の<span class="num">1枚</span>で、<wbr>指を<wbr>止める<wbr>見せ方が<wbr>分かります。</span></div>
-    <div class="cover-lead-item"><span class="cover-lead-mark" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 11 11"><path d="M2,5.5 L4.5,8 L9,2.5" fill="none" stroke="var(--card)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="cover-lead-text">大事な<wbr>物が<wbr>隠れない、<wbr>置き場所が<wbr>分かります。</span></div>
-  </div>
+  <hr class="cover-rule">
+  <ul class="cover-lead">
+    <li class="cover-lead-item"><span class="cover-lead-mark" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 10 10"><path d="M1.5,5 L4,7.5 L8.5,2" fill="none" stroke="var(--card)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="cover-lead-text">音なしでも<wbr>伝わる、<wbr>テロップの<wbr>作り方が<wbr>分かります。</span></li>
+    <li class="cover-lead-item"><span class="cover-lead-mark" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 10 10"><path d="M1.5,5 L4,7.5 L8.5,2" fill="none" stroke="var(--card)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="cover-lead-text">最初の<span class="num">1枚</span>で、<wbr>指を<wbr>止める<wbr>見せ方が<wbr>分かります。</span></li>
+    <li class="cover-lead-item"><span class="cover-lead-mark" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 10 10"><path d="M1.5,5 L4,7.5 L8.5,2" fill="none" stroke="var(--card)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="cover-lead-text">大事な<wbr>物が<wbr>隠れない、<wbr>置き場所が<wbr>分かります。</span></li>
+  </ul>
   <div class="cover-meta">
-    <div class="cover-meta-row"><span class="cover-meta-k">読む目安</span><span class="cover-meta-v"><span class="num nowrap">10分</span></span></div>
-    <div class="cover-meta-row"><span class="cover-meta-k">必要なもの</span><span class="cover-meta-v"><span class="nowrap">スマホ1台</span></span></div>
+    <div class="cover-meta-item"><span class="cover-meta-k">読む<wbr>目安</span><span class="cover-meta-v num nowrap">10分</span></div>
+    <div class="cover-meta-item"><span class="cover-meta-k">必要な<wbr>もの</span><span class="cover-meta-v nowrap">スマホ1台</span></div>
   </div>
-  <figure class="cover-art">
-    <svg viewBox="0 0 330 190" role="img" aria-labelledby="fig1-title">
-      <title id="fig1-title">暗地の上に縦型フレームが1つあり、その中央に大きな文字の塊が浮かぶ。フレーム下の帯だけ薄い。文字塊の縁が強調色になっている図</title>
-      <rect x="97" y="22" width="120" height="164" rx="20" fill="none" stroke="var(--cyan-deep)" stroke-opacity=".6" stroke-width="2"/>
-      <rect x="105" y="14" width="120" height="164" rx="20" fill="none" stroke="var(--card)" stroke-opacity=".28" stroke-width="2"/>
-      <rect x="122" y="72" width="86" height="50" rx="14" fill="rgba(255,255,255,.08)" stroke="var(--violet-vivid)" stroke-width="2"/>
-      <rect x="134" y="86" width="62" height="8" rx="6" fill="var(--card)" opacity=".85"/>
-      <rect x="134" y="100" width="46" height="8" rx="6" fill="var(--violet-bright)" opacity=".9"/>
-      <rect x="112" y="156" width="106" height="14" rx="6" fill="rgba(255,255,255,.06)"/>
+  <figure>
+    <svg viewBox="0 0 300 260" role="img" aria-labelledby="fig1-title">
+      <title id="fig1-title">暗地の中央に縦型のスマホ画面フレームが1つ。画面の中央に大きな文字の塊が浮かび、画面下にはUIの帯だけが薄く見える図</title>
+      <rect x="90" y="14" width="120" height="220" rx="18" fill="none" stroke="var(--card)" stroke-opacity=".5" stroke-width="2"/>
+      <rect x="138" y="24" width="24" height="5" rx="2.5" fill="var(--card)" opacity=".4"/>
+      <rect x="98" y="108" width="104" height="56" fill="var(--cobalt-deep)" stroke="var(--sand-vivid)" stroke-width="1.5"/>
+      <text x="150" y="132" text-anchor="middle" font-size="13" font-weight="700" fill="var(--card)">音を消しても</text>
+      <text x="150" y="152" text-anchor="middle" font-size="13" font-weight="700" fill="var(--sand-bright)">伝わる。</text>
+      <rect x="104" y="200" width="92" height="9" rx="4.5" fill="var(--card)" opacity=".08"/>
+      <rect x="130" y="222" width="40" height="4" rx="2" fill="var(--card)" opacity=".35"/>
     </svg>
     <figcaption>音を<wbr>消しても、<wbr>伝わる。</figcaption>
   </figure>
-</header>
-
-<section id="intro" class="block reveal">
-  <span class="eyebrow">はじめに</span>
-  <h2 class="h2">テロップは、<br>飾りでは<wbr>ない</h2>
-  <p class="lead"><span class="nowrap">ショート動画</span>の<wbr>多くは、<wbr>音を<wbr>消したまま<wbr>見られます。<wbr>電車でも、<wbr>布団の<wbr>中でもです。</p>
-  <figure>
-    <svg viewBox="0 0 330 130" role="img" aria-labelledby="fig2-title">
-      <title id="fig2-title">横長の帯グラフ。大半を強調色で塗り音なしで見る人を示し、残りを薄色で音ありで見る人を示す</title>
-      <rect x="24" y="50" width="282" height="36" rx="8" fill="var(--line)"/>
-      <rect x="24" y="50" width="240" height="36" rx="8" fill="var(--cyan-vivid)"/>
-      <text x="34" y="34" font-size="13" fill="var(--ink)">音なしで見る人</text>
-      <text x="282" y="108" text-anchor="end" font-size="13" fill="var(--ink3)">音ありで見る人</text>
-    </svg>
-    <figcaption>多くの<wbr>人が、<wbr>音を<wbr>消している。</figcaption>
-  </figure>
-  <p class="lead" style="margin-top:18px">だから<wbr>文字は、<wbr>あれば<wbr>良いものでは<wbr>ありません。<wbr>動画の<wbr>本体です。</p>
-  <figure>
-    <svg viewBox="0 0 330 210" role="img" aria-labelledby="fig3-title">
-      <title id="fig3-title">左右2枚のカードの図。左は音あり前提で音の波マークだけの画面、右は音なし前提で大きな文字が乗った画面。右の文字塊だけ強調色</title>
-      <rect x="20" y="16" width="130" height="176" rx="14" fill="var(--card)" stroke="var(--line2)" stroke-width="1.5"/>
-      <text x="32" y="40" font-size="13" fill="var(--ink2)">音あり前提</text>
-      <path d="M70,90 A14,14 0 0 1 70,118" fill="none" stroke="var(--ink3)" stroke-width="2"/>
-      <path d="M60,78 A26,26 0 0 1 60,130" fill="none" stroke="var(--ink3)" stroke-width="1.5" opacity=".6"/>
-      <circle cx="60" cy="104" r="4" fill="var(--ink3)"/>
-      <rect x="180" y="16" width="130" height="176" rx="14" fill="var(--card)" stroke="var(--violet-vivid)" stroke-width="1.5"/>
-      <text x="192" y="40" font-size="13" fill="var(--ink2)">音なし前提</text>
-      <rect x="200" y="80" width="90" height="50" rx="11" fill="var(--violet-soft)" stroke="var(--violet-vivid)" stroke-width="1.5"/>
-      <rect x="212" y="94" width="66" height="8" rx="6" fill="var(--violet-text)" opacity=".8"/>
-      <rect x="212" y="108" width="50" height="8" rx="6" fill="var(--violet-text)" opacity=".6"/>
-    </svg>
-    <figcaption>声より<wbr>先に、<wbr>文字で<wbr>伝える。</figcaption>
-  </figure>
 </section>
 
-<div class="divider"></div>
-
-<section id="zone" class="block reveal">
-  <span class="eyebrow">置き場所</span>
-  <h2 class="h2">端と<wbr>下は、<br>隠れる</h2>
-  <p class="lead">画面の<wbr>端と<wbr>下には、<wbr>ボタンや<wbr>説明が<wbr>重なります。<wbr>そこに<wbr>置いた<wbr>文字は、<wbr>隠れて<wbr>読めません。</p>
-  <figure>
-    <svg viewBox="0 0 330 270" role="img" aria-labelledby="fig4-title">
-      <title id="fig4-title">縦型フレームの図。中央から上に安全地帯の枠があり、上の帯と下の帯は薄いグレーでここは隠れると示す</title>
-      <rect x="105" y="14" width="120" height="240" rx="20" fill="none" stroke="var(--line2)" stroke-width="2"/>
-      <rect x="105" y="14" width="120" height="30" fill="var(--line)" opacity=".6"/>
-      <rect x="105" y="200" width="120" height="54" fill="var(--line)" opacity=".6"/>
-      <rect x="117" y="60" width="96" height="120" rx="14" fill="none" stroke="var(--violet-vivid)" stroke-width="2" stroke-dasharray="4,3"/>
-      <text x="165" y="124" text-anchor="middle" font-size="13" font-weight="600" fill="var(--violet-text)">安全地帯</text>
-    </svg>
-    <figcaption>真ん中〜上に、<wbr>置く。</figcaption>
-  </figure>
-  <p class="lead" style="margin-top:18px">大事な<wbr>文字や<wbr>顔は、<wbr>真ん中から<wbr>少し<wbr>上に<wbr>置きます。<wbr>ここが<wbr>安全地帯です。</p>
-  <figure>
-    <svg viewBox="0 0 330 272" role="img" aria-labelledby="fig5-title">
-      <title id="fig5-title">縦型フレームの下の約2割にボタン類を並べ、そこに文字を置くと重なって読めない様子を示す図。下2割を薄い色で示す</title>
-      <rect x="105" y="14" width="120" height="240" rx="20" fill="none" stroke="var(--line2)" stroke-width="2"/>
-      <rect x="105" y="204" width="120" height="50" fill="var(--cyan-soft)"/>
-      <circle cx="130" cy="229" r="10" fill="none" stroke="var(--ink3)" stroke-width="1.5"/>
-      <circle cx="165" cy="229" r="10" fill="none" stroke="var(--ink3)" stroke-width="1.5"/>
-      <rect x="188" y="221" width="26" height="16" rx="6" fill="none" stroke="var(--ink3)" stroke-width="1.5"/>
-      <rect x="120" y="216" width="90" height="10" rx="4" fill="var(--violet-vivid)" opacity=".5"/>
-      <line x1="112" y1="200" x2="218" y2="200" stroke="var(--violet-vivid)" stroke-width="1.5" stroke-dasharray="3,3"/>
-      <text x="165" y="186" text-anchor="middle" font-size="13" font-weight="600" fill="var(--violet-text)">下2割</text>
-    </svg>
-    <figcaption>下の<span class="num">2割</span>は、<wbr>危ない。</figcaption>
-  </figure>
-</section>
-
-<section id="first" class="block dark reveal">
-  <span class="eyebrow">いちばん大事な話</span>
-  <h2 class="h2">最初の<span class="num">1枚</span>が、<br>サムネに<wbr>なる</h2>
-  <p class="lead"><span class="nowrap">ショート動画</span>は、<wbr>最初の<span class="num">1</span>フレームが<wbr>サムネの<wbr>代わりです。<wbr>ここで<wbr>止まるか、<wbr>流されるかが<wbr>決まります。</p>
-  <figure>
-    <svg viewBox="0 0 330 220" role="img" aria-labelledby="fig6-title">
-      <title id="fig6-title">暗地の上に縦型フレームがあり、中に特大の文字が画面いっぱいに広がる図。文字は白と一部強調色</title>
-      <rect x="70" y="14" width="190" height="192" rx="20" fill="none" stroke="var(--card)" stroke-opacity=".3" stroke-width="2"/>
-      <rect x="90" y="60" width="150" height="100" rx="14" fill="rgba(255,255,255,.06)"/>
-      <rect x="102" y="76" width="126" height="16" rx="8" fill="var(--card)"/>
-      <rect x="102" y="100" width="100" height="16" rx="8" fill="var(--violet-bright)"/>
-      <rect x="102" y="124" width="70" height="16" rx="8" fill="var(--card)" opacity=".7"/>
-    </svg>
-    <figcaption>1枚目で、<wbr>勝負が<wbr>決まる。</figcaption>
-  </figure>
-  <p class="lead" style="margin-top:18px">だから、<span class="num">0〜3秒</span>で<wbr>強い<wbr>言葉を、<wbr>画面いっぱいに<wbr>出します。<wbr>小さく<wbr>始めては<wbr>いけません。</p>
-  <p class="fine" style="margin-top:18px"><span class="num nowrap">2026年7月時点</span>でも、<wbr>この<wbr>最初の<wbr>見せ方が、<wbr>伸びるかどうかを<wbr>大きく<wbr>左右します。</p>
-  <figure>
-    <svg viewBox="0 0 330 210" role="img" aria-labelledby="fig7-title">
-      <title id="fig7-title">弱い1枚と強い1枚の対比。左は小さい文字で余白だらけ、右は画面いっぱいの大きな文字。右は強調色の枠</title>
-      <rect x="20" y="16" width="130" height="176" rx="14" fill="rgba(255,255,255,.05)" stroke="rgba(255,255,255,.2)" stroke-width="1.5"/>
-      <text x="32" y="40" font-size="13" fill="var(--card)" opacity=".8">小さい文字</text>
-      <rect x="60" y="90" width="50" height="16" rx="6" fill="var(--card)" opacity=".5"/>
-      <rect x="180" y="16" width="130" height="176" rx="14" fill="rgba(255,255,255,.05)" stroke="var(--violet-vivid)" stroke-width="2"/>
-      <text x="192" y="40" font-size="13" fill="var(--violet-bright)">大きい文字</text>
-      <rect x="196" y="70" width="98" height="60" rx="11" fill="rgba(183,166,238,.15)"/>
-      <rect x="206" y="84" width="78" height="12" rx="6" fill="var(--violet-bright)"/>
-      <rect x="206" y="104" width="60" height="12" rx="6" fill="var(--violet-bright)" opacity=".7"/>
-    </svg>
-    <figcaption>小さく<wbr>出さない。<wbr>大きく<wbr>出す。</figcaption>
-  </figure>
-</section>
-
-<section id="telop" class="block reveal">
-  <span class="eyebrow">見せ方の基本</span>
-  <h2 class="h2">太く、<wbr>短く、<br><span class="num">2行</span>まで</h2>
-  <p class="lead">細い<wbr>文字と<wbr>小さい<wbr>文字は、<wbr>スマホでは<wbr>読めません。<wbr>太い<wbr>ゴシックで、<wbr>大きく<wbr>出します。</p>
-  <figure>
-    <svg viewBox="0 0 330 140" role="img" aria-labelledby="fig8-title">
-      <title id="fig8-title">1行は14字まで・2行までを示す図。2本の下線つきの行があり、3行目には×印がついている</title>
-      <text x="24" y="16" font-size="13" fill="var(--ink3)">1行目</text>
-      <line x1="24" y1="26" x2="220" y2="26" stroke="var(--line2)" stroke-width="1.5"/>
-      <line x1="24" y1="30" x2="220" y2="30" stroke="var(--violet-vivid)" stroke-width="2"/>
-      <text x="24" y="56" font-size="13" fill="var(--ink3)">2行目</text>
-      <line x1="24" y1="66" x2="180" y2="66" stroke="var(--line2)" stroke-width="1.5"/>
-      <line x1="24" y1="70" x2="180" y2="70" stroke="var(--violet-vivid)" stroke-width="2"/>
-      <rect x="24" y="90" width="100" height="30" rx="6" fill="none" stroke="var(--line2)" stroke-width="1.5" opacity=".5"/>
-      <line x1="30" y1="96" x2="118" y2="114" stroke="var(--ink3)" stroke-width="2"/>
-      <line x1="118" y1="96" x2="30" y2="114" stroke="var(--ink3)" stroke-width="2"/>
-      <text x="136" y="109" font-size="13" fill="var(--ink3)">3行目は×</text>
-    </svg>
-    <figcaption><span class="num">1行</span>は<wbr>短く、<span class="num">2行</span>まで。</figcaption>
-  </figure>
-  <p class="lead" style="margin-top:18px"><span class="num">1行</span>は<wbr>短くします。<wbr>目安は<span class="num">14文字</span>くらいまで。<wbr>長いときは、<span class="num">2行</span>までに<wbr>分けます。</p>
-  <figure>
-    <svg viewBox="0 0 330 100" role="img" aria-labelledby="fig9-title">
-      <title id="fig9-title">太字と細字の見え方対比の図。左は太い文字ではっきり、右は細い文字でかすれて見えにくい様子</title>
-      <text x="24" y="24" font-size="13" fill="var(--ink3)">太い</text>
-      <rect x="24" y="40" width="120" height="34" rx="6" fill="var(--cyan-soft)"/>
-      <rect x="34" y="50" width="100" height="14" rx="4" fill="var(--cyan-vivid)"/>
-      <text x="180" y="24" font-size="13" fill="var(--ink3)">細い</text>
-      <rect x="180" y="40" width="120" height="34" rx="6" fill="var(--cyan-soft)" opacity=".3"/>
-      <rect x="190" y="55" width="100" height="4" rx="3" fill="var(--line2)"/>
-    </svg>
-    <figcaption>細い<wbr>字は、<wbr>読まれない。</figcaption>
-  </figure>
-</section>
-
-<div class="divider"></div>
-
-<section id="sync" class="block reveal">
-  <span class="eyebrow">目を止めない</span>
-  <h2 class="h2">話と<wbr>文字を、<br>合わせる</h2>
-  <p class="lead">話した<wbr>言葉が、<wbr>その場で<wbr>文字になると、<wbr>頭に<wbr>すっと<wbr>入ります。<wbr>声と<wbr>文字が<wbr>ずれると、<wbr>読みにくく<wbr>なります。</p>
-  <figure>
-    <svg viewBox="0 0 330 110" role="img" aria-labelledby="fig10-title">
-      <title id="fig10-title">上下に2本の帯を並べ、同じ位置で縦線がそろう同期を示す図。上が声、下が文字。そろった縦線が強調色</title>
-      <text x="24" y="14" font-size="13" fill="var(--ink3)">声</text>
-      <line x1="24" y1="34" x2="306" y2="34" stroke="var(--line2)" stroke-width="1.5"/>
-      <line x1="60" y1="26" x2="60" y2="42" stroke="var(--cyan-vivid)" stroke-width="2"/>
-      <line x1="150" y1="26" x2="150" y2="42" stroke="var(--cyan-vivid)" stroke-width="2"/>
-      <line x1="240" y1="26" x2="240" y2="42" stroke="var(--cyan-vivid)" stroke-width="2"/>
-      <text x="24" y="68" font-size="13" fill="var(--ink3)">文字</text>
-      <line x1="24" y1="94" x2="306" y2="94" stroke="var(--line2)" stroke-width="1.5"/>
-      <line x1="60" y1="86" x2="60" y2="102" stroke="var(--violet-vivid)" stroke-width="2.5"/>
-      <line x1="150" y1="86" x2="150" y2="102" stroke="var(--violet-vivid)" stroke-width="2.5"/>
-      <line x1="240" y1="86" x2="240" y2="102" stroke="var(--violet-vivid)" stroke-width="2.5"/>
-    </svg>
-    <figcaption>声と文字を、<wbr>ぴったり。</figcaption>
-  </figure>
-  <p class="lead" style="margin-top:18px"><span class="num">2〜3秒</span>ごとに、<wbr>文字や<wbr>画面を<wbr>変えます。<wbr>変化が<wbr>ないと、<wbr>人は<wbr>飽きて<wbr>離れます。</p>
-  <figure>
-    <svg viewBox="0 0 330 130" role="img" aria-labelledby="fig11-title">
-      <title id="fig11-title">横に等間隔のメモリを打ち、各メモリの上に変化を示す小さな縦線を立てた図。1本だけ強調色</title>
-      <line x1="24" y1="70" x2="306" y2="70" stroke="var(--line2)" stroke-width="1.5"/>
-      <line x1="50" y1="46" x2="50" y2="70" stroke="var(--cyan-vivid)" stroke-width="3" stroke-linecap="round"/>
-      <circle cx="50" cy="70" r="3" fill="var(--cyan-vivid)"/>
-      <text x="50" y="92" text-anchor="middle" font-size="13" fill="var(--ink3)">2秒</text>
-      <line x1="94" y1="42" x2="94" y2="70" stroke="var(--violet-vivid)" stroke-width="3.5" stroke-linecap="round"/>
-      <circle cx="94" cy="70" r="3.5" fill="var(--violet-vivid)"/>
-      <text x="94" y="92" text-anchor="middle" font-size="13" fill="var(--violet-text)">4秒</text>
-      <line x1="138" y1="46" x2="138" y2="70" stroke="var(--cyan-vivid)" stroke-width="3" stroke-linecap="round"/>
-      <circle cx="138" cy="70" r="3" fill="var(--cyan-vivid)"/>
-      <text x="138" y="92" text-anchor="middle" font-size="13" fill="var(--ink3)">6秒</text>
-      <line x1="182" y1="46" x2="182" y2="70" stroke="var(--cyan-vivid)" stroke-width="3" stroke-linecap="round" opacity=".8"/>
-      <circle cx="182" cy="70" r="3" fill="var(--cyan-vivid)" opacity=".8"/>
-      <line x1="226" y1="46" x2="226" y2="70" stroke="var(--cyan-vivid)" stroke-width="3" stroke-linecap="round"/>
-      <circle cx="226" cy="70" r="3" fill="var(--cyan-vivid)"/>
-      <line x1="270" y1="46" x2="270" y2="70" stroke="var(--cyan-vivid)" stroke-width="3" stroke-linecap="round" opacity=".8"/>
-      <circle cx="270" cy="70" r="3" fill="var(--cyan-vivid)" opacity=".8"/>
-    </svg>
-    <figcaption><span class="num">2〜3秒</span>ごとに、<wbr>ひと<wbr>変化。</figcaption>
-  </figure>
-  <figure>
-    <svg viewBox="0 0 330 120" role="img" aria-labelledby="fig12-title">
-      <title id="fig12-title">文字が1語ずつ現れる様子を3段の短い帯で示す図。1語→2語→3語と増えていく</title>
-      <text x="24" y="20" font-size="13" fill="var(--ink3)">1語目</text>
-      <rect x="90" y="8" width="40" height="16" rx="6" fill="var(--cyan-vivid)"/>
-      <text x="24" y="60" font-size="13" fill="var(--ink3)">2語目</text>
-      <rect x="90" y="48" width="40" height="16" rx="6" fill="var(--cyan-vivid)"/>
-      <rect x="134" y="48" width="40" height="16" rx="6" fill="var(--cyan-vivid)" opacity=".7"/>
-      <text x="24" y="100" font-size="13" fill="var(--ink3)">3語目</text>
-      <rect x="90" y="88" width="40" height="16" rx="6" fill="var(--cyan-vivid)"/>
-      <rect x="134" y="88" width="40" height="16" rx="6" fill="var(--cyan-vivid)" opacity=".7"/>
-      <rect x="178" y="88" width="40" height="16" rx="6" fill="var(--violet-vivid)"/>
-    </svg>
-    <figcaption><span class="num">1語</span>ずつ<wbr>出すと、<wbr>目が<wbr>動く。</figcaption>
-  </figure>
-</section>
-
-<div class="divider"></div>
-
-<section id="keyword" class="block reveal">
-  <span class="eyebrow">メリハリ</span>
-  <h2 class="h2">全部<wbr>目立たせると、<br>何も<wbr>残らない</h2>
-  <p class="lead">画面の<wbr>文字を<wbr>全部<wbr>強調すると、<wbr>どれも<wbr>目立ちません。<wbr>強調は、<span class="num">1語</span>だけに<wbr>します。</p>
-  <figure>
-    <svg viewBox="0 0 330 210" role="img" aria-labelledby="fig13-title">
-      <title id="fig13-title">左右対比の図。左は全部の言葉に強調がついてうるさく、右は1語だけ強調されていて見やすい</title>
-      <rect x="20" y="16" width="130" height="176" rx="14" fill="var(--card)" stroke="var(--line2)" stroke-width="1.5"/>
-      <text x="32" y="40" font-size="13" fill="var(--ink2)">全部強調</text>
-      <rect x="32" y="56" width="40" height="16" rx="4" fill="none" stroke="var(--cyan-vivid)" stroke-width="1.5"/>
-      <rect x="78" y="56" width="40" height="16" rx="4" fill="none" stroke="var(--cyan-vivid)" stroke-width="1.5"/>
-      <rect x="32" y="80" width="40" height="16" rx="4" fill="none" stroke="var(--cyan-vivid)" stroke-width="1.5"/>
-      <rect x="78" y="80" width="40" height="16" rx="4" fill="none" stroke="var(--cyan-vivid)" stroke-width="1.5"/>
-      <rect x="32" y="104" width="86" height="16" rx="4" fill="none" stroke="var(--cyan-vivid)" stroke-width="1.5"/>
-      <rect x="180" y="16" width="130" height="176" rx="14" fill="var(--card)" stroke="var(--violet-vivid)" stroke-width="1.5"/>
-      <text x="192" y="40" font-size="13" fill="var(--ink2)">1語だけ強調</text>
-      <rect x="192" y="56" width="40" height="16" rx="4" fill="var(--line)"/>
-      <rect x="238" y="56" width="40" height="16" rx="4" fill="var(--violet-vivid)"/>
-      <rect x="192" y="80" width="40" height="16" rx="4" fill="var(--line)"/>
-      <rect x="238" y="80" width="40" height="16" rx="4" fill="var(--line)"/>
-      <rect x="192" y="104" width="86" height="16" rx="4" fill="var(--line)"/>
-    </svg>
-    <figcaption>強調は、<span class="num">1語</span>だけ。</figcaption>
-  </figure>
-  <p class="lead" style="margin-top:18px">強調の<wbr>色も、<span class="num">1つ</span>に<wbr>決めます。<wbr>色を<wbr>増やすほど、<wbr>散らかって<wbr>見えます。</p>
-  <figure>
-    <svg viewBox="0 0 330 100" role="img" aria-labelledby="fig14-title">
-      <title id="fig14-title">1つの文の中でキーワード1語だけを強調色の下線で示す図。ここだけ、と小さく添えてある</title>
-      <rect x="24" y="40" width="40" height="16" rx="4" fill="var(--line)"/>
-      <rect x="68" y="40" width="50" height="16" rx="4" fill="var(--line)"/>
-      <rect x="122" y="40" width="60" height="16" rx="4" fill="var(--violet-soft)"/>
-      <line x1="122" y1="60" x2="182" y2="60" stroke="var(--violet-vivid)" stroke-width="2.5"/>
-      <rect x="186" y="40" width="40" height="16" rx="4" fill="var(--line)"/>
-      <rect x="230" y="40" width="50" height="16" rx="4" fill="var(--line)"/>
-      <text x="152" y="84" text-anchor="middle" font-size="13" font-weight="600" fill="var(--violet-text)">ここだけ</text>
-    </svg>
-    <figcaption>いちばん<wbr>大事な、<span class="num">1語</span>に。</figcaption>
-  </figure>
-</section>
-
-<div class="divider"></div>
-
-<section id="contrast" class="block reveal">
-  <span class="eyebrow">読めるように</span>
-  <h2 class="h2">背景に、<br>負けないように</h2>
-  <p class="lead">明るい<wbr>背景に<wbr>白い<wbr>文字を<wbr>置くと、<wbr>消えて<wbr>見えません。<wbr>文字が<wbr>読めなければ、<wbr>意味が<wbr>ありません。</p>
-  <figure>
-    <svg viewBox="0 0 330 150" role="img" aria-labelledby="fig15-title">
-      <title id="fig15-title">明るい面に薄い文字が消えて見える様子と、その隣に帯を敷いた文字がくっきり見える様子の対比図</title>
-      <rect x="24" y="20" width="130" height="90" rx="11" fill="var(--paper)" stroke="var(--line2)" stroke-width="1.5"/>
-      <rect x="40" y="56" width="90" height="14" rx="6" fill="var(--card)" opacity=".4"/>
-      <text x="85" y="134" text-anchor="middle" font-size="13" fill="var(--ink3)">消えて見える</text>
-      <rect x="176" y="20" width="130" height="90" rx="11" fill="var(--paper)" stroke="var(--line2)" stroke-width="1.5"/>
-      <rect x="192" y="56" width="98" height="30" rx="6" fill="var(--cyan-vivid)"/>
-      <rect x="200" y="64" width="80" height="14" rx="6" fill="var(--card)"/>
-      <text x="241" y="134" text-anchor="middle" font-size="13" fill="var(--ink3)">帯でくっきり</text>
-    </svg>
-    <figcaption>帯を<wbr>敷くと、<wbr>消えない。</figcaption>
-  </figure>
-  <p class="lead" style="margin-top:18px">文字の<wbr>下に<wbr>帯を<wbr>敷くか、<wbr>縁取るか、<wbr>背景を<wbr>暗くします。<wbr>どれか<span class="num">1つ</span>で、<wbr>ぐっと<wbr>読みやすく<wbr>なります。</p>
-  <figure>
-    <svg viewBox="0 0 330 280" role="img" aria-labelledby="fig16-title">
-      <title id="fig16-title">3つの見せ方カードの図。帯・縁取り・背景を暗く、の3枚が並ぶ。1枚だけ強調色の枠</title>
-      <rect x="24" y="10" width="282" height="80" rx="11" fill="var(--card)" stroke="var(--line2)" stroke-width="1.5"/>
-      <text x="40" y="34" font-size="13" font-weight="600" fill="var(--ink)">帯</text>
-      <rect x="90" y="24" width="180" height="40" rx="8" fill="var(--paper)"/>
-      <rect x="106" y="36" width="120" height="16" rx="6" fill="var(--cyan-vivid)"/>
-      <rect x="24" y="100" width="282" height="80" rx="11" fill="var(--card)" stroke="var(--line2)" stroke-width="1.5"/>
-      <text x="40" y="124" font-size="13" font-weight="600" fill="var(--ink)">縁取り</text>
-      <rect x="90" y="114" width="180" height="40" rx="8" fill="var(--paper)"/>
-      <rect x="106" y="126" width="120" height="16" rx="6" fill="none" stroke="var(--cyan-vivid)" stroke-width="2"/>
-      <rect x="24" y="190" width="282" height="80" rx="11" fill="var(--violet-soft)" stroke="var(--violet-vivid)" stroke-width="2"/>
-      <text x="40" y="214" font-size="13" font-weight="600" fill="var(--violet-text)">背景を暗く</text>
-      <rect x="90" y="226" width="180" height="34" rx="8" fill="var(--violet-deep)"/>
-      <rect x="106" y="235" width="120" height="16" rx="6" fill="var(--card)"/>
-    </svg>
-    <figcaption>帯・縁・暗く、<wbr>から<span class="num">1つ</span>。</figcaption>
-  </figure>
-</section>
-
-<div class="divider"></div>
-
-<section id="layer" class="block reveal">
-  <span class="eyebrow">文字は2種類</span>
-  <h2 class="h2">字幕と<wbr>見出しは、<br>役割が<wbr>ちがう</h2>
-  <p class="lead">字幕は、<wbr>話した<wbr>言葉を<wbr>そのまま<wbr>文字にした<wbr>ものです。<wbr>聞こえない<wbr>人の<wbr>助けに<wbr>なります。</p>
-  <figure>
-    <svg viewBox="0 0 330 260" role="img" aria-labelledby="fig17-title">
-      <title id="fig17-title">縦型フレームを2層で示す図。上に大きな見出しテロップ、下に小さめの字幕。見出しの枠が強調色</title>
-      <rect x="105" y="14" width="120" height="230" rx="20" fill="none" stroke="var(--line2)" stroke-width="2"/>
-      <rect x="117" y="40" width="96" height="70" rx="11" fill="var(--violet-soft)" stroke="var(--violet-vivid)" stroke-width="2"/>
-      <rect x="129" y="58" width="72" height="10" rx="6" fill="var(--violet-text)" opacity=".8"/>
-      <rect x="129" y="76" width="56" height="10" rx="6" fill="var(--violet-text)" opacity=".6"/>
-      <text x="165" y="134" text-anchor="middle" font-size="13" font-weight="600" fill="var(--violet-text)">見出し</text>
-      <rect x="129" y="180" width="72" height="30" rx="8" fill="var(--card)" stroke="var(--line2)" stroke-width="1.5"/>
-      <rect x="135" y="190" width="60" height="8" rx="4" fill="var(--ink3)" opacity=".6"/>
-      <text x="165" y="234" text-anchor="middle" font-size="13" fill="var(--ink3)">字幕</text>
-    </svg>
-    <figcaption>見出しで<wbr>導き、<wbr>字幕で<wbr>補う。</figcaption>
-  </figure>
-  <p class="lead" style="margin-top:18px">見出し<wbr>テロップは、<wbr>道しるべです。<wbr>今から<wbr>何の<wbr>話か、<wbr>一目で<wbr>分かるように<wbr>します。</p>
-</section>
-
-<div class="divider"></div>
-
-<section id="ng" class="block reveal">
-  <span class="eyebrow">気をつける</span>
-  <h2 class="h2">やりがちな、<br><span class="num">5つ</span>の<span class="nowrap">NG</span></h2>
-  <figure>
-    <svg viewBox="0 0 330 300" role="img" aria-labelledby="fig18-title">
-      <title id="fig18-title">NGリスト5項目の図。文字が細い、文字が小さい、大事な文字を下に置く、詰め込みすぎ、背景に埋もれる、の5行が並び、各行の左に強調色の×印がある</title>
-      <rect x="24" y="10" width="22" height="22" rx="7" fill="var(--violet-soft)" stroke="var(--violet-vivid)" stroke-width="1.5"/>
-      <line x1="29" y1="15" x2="41" y2="27" stroke="var(--violet-vivid)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="41" y1="15" x2="29" y2="27" stroke="var(--violet-vivid)" stroke-width="2" stroke-linecap="round"/>
-      <text x="56" y="24" font-size="13" fill="var(--ink)">文字が細い。</text>
-      <text x="56" y="40" font-size="13" fill="var(--ink)">太いゴシックに。</text>
-      <rect x="24" y="70" width="22" height="22" rx="7" fill="var(--violet-soft)" stroke="var(--violet-vivid)" stroke-width="1.5"/>
-      <line x1="29" y1="75" x2="41" y2="87" stroke="var(--violet-vivid)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="41" y1="75" x2="29" y2="87" stroke="var(--violet-vivid)" stroke-width="2" stroke-linecap="round"/>
-      <text x="56" y="84" font-size="13" fill="var(--ink)">文字が小さい。</text>
-      <text x="56" y="100" font-size="13" fill="var(--ink)">大きくする。</text>
-      <rect x="24" y="130" width="22" height="22" rx="7" fill="var(--violet-soft)" stroke="var(--violet-vivid)" stroke-width="1.5"/>
-      <line x1="29" y1="135" x2="41" y2="147" stroke="var(--violet-vivid)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="41" y1="135" x2="29" y2="147" stroke="var(--violet-vivid)" stroke-width="2" stroke-linecap="round"/>
-      <text x="56" y="144" font-size="13" fill="var(--ink)">大事な文字を下に</text>
-      <text x="56" y="160" font-size="13" fill="var(--ink)">置く。中央〜上へ。</text>
-      <rect x="24" y="190" width="22" height="22" rx="7" fill="var(--violet-soft)" stroke="var(--violet-vivid)" stroke-width="1.5"/>
-      <line x1="29" y1="195" x2="41" y2="207" stroke="var(--violet-vivid)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="41" y1="195" x2="29" y2="207" stroke="var(--violet-vivid)" stroke-width="2" stroke-linecap="round"/>
-      <text x="56" y="204" font-size="13" fill="var(--ink)">1画面に詰め込み</text>
-      <text x="56" y="220" font-size="13" fill="var(--ink)">すぎ。2行までに。</text>
-      <rect x="24" y="250" width="22" height="22" rx="7" fill="var(--violet-soft)" stroke="var(--violet-vivid)" stroke-width="1.5"/>
-      <line x1="29" y1="255" x2="41" y2="267" stroke="var(--violet-vivid)" stroke-width="2" stroke-linecap="round"/>
-      <line x1="41" y1="255" x2="29" y2="267" stroke="var(--violet-vivid)" stroke-width="2" stroke-linecap="round"/>
-      <text x="56" y="264" font-size="13" fill="var(--ink)">背景に埋もれる。</text>
-      <text x="56" y="280" font-size="13" fill="var(--ink)">帯か縁取りを。</text>
-    </svg>
-    <figcaption>この<span class="num">5つ</span>を、<wbr>避ける。</figcaption>
-  </figure>
-  <p class="lead" style="margin-top:18px">どれも、<wbr>直すのは<wbr>簡単です。<span class="num">1つ</span>ずつ<wbr>見直すだけで、<wbr>見え方が<wbr>変わります。</p>
-</section>
-
-<div class="divider"></div>
-
-<section id="ai" class="block reveal">
-  <span class="eyebrow">時短のコツ</span>
-  <h2 class="h2">テロップ案も、<br><span class="nowrap">AI</span>に<wbr>出させる</h2>
-  <p class="lead">字幕と<wbr>テロップの<wbr>案は、<span class="nowrap">AI</span>に<wbr>出させると<wbr>速いです。<span class="nowrap">ChatGPT</span>や<span class="nowrap">Gemini</span>に、<wbr>次の<wbr>文を<wbr>貼ります。</p>
-  <figure class="prompt-figure">
-    <svg viewBox="0 0 330 34" role="img" aria-labelledby="fig19-title">
-      <title id="fig19-title">コピペ用のプロンプトの型枠を示す装飾的な角の飾り線の図</title>
-      <path d="M20,26 V12 H34" fill="none" stroke="var(--violet-vivid)" stroke-width="2" stroke-linecap="round"/>
-      <path d="M310,26 V12 H296" fill="none" stroke="var(--violet-vivid)" stroke-width="2" stroke-linecap="round"/>
-      <text x="165" y="21" text-anchor="middle" font-size="13" font-weight="600" fill="var(--violet-text)">コピペ用プロンプト</text>
-    </svg>
-    <div class="prompt-frame">
-      <p class="prompt-label">この文をそのまま貼ります</p>
-      <div class="prompt-body">あなたは、ショート動画の編集者です。
-音を消して見る人にも伝わる、テロップ設計を作ってください。
-・動画のテーマ：〔ここに書く〕
-・話す内容（あれば）：〔ここに書く〕
-
-出してほしいもの：
-①最初の1枚に出す「強い一言」を3案（10〜14文字・画面いっぱい向け）。
-②本編のテロップ案（1行14文字まで・2行まで・話し言葉）。
-③強調する1語（各テロップで1つだけ）。
-④気をつける点（下に置かない・帯で読ませる など）を一言ずつ。
-
-むずかしい言葉は使わず、短くまとめてください。</div>
+<section id="intro" class="reveal">
+  <header class="band dark">
+    <span class="band-no" aria-hidden="true">01</span>
+    <span class="band-eyebrow c-cobalt">はじめに</span>
+    <hr class="band-rule c-cobalt">
+    <h2 class="band-title">テロップは、<br>飾りでは<wbr>ない</h2>
+  </header>
+  <div class="plate">
+    <p class="lead"><span class="nowrap">ショート動画</span>の<wbr>多くは、<wbr>音を<wbr>消したまま<wbr>見られます。<wbr>電車でも、<wbr>布団の<wbr>中でもです。</p>
+    <figure>
+      <svg viewBox="0 0 300 130" role="img" aria-labelledby="fig2-title">
+        <title id="fig2-title">横長の帯グラフ。大半をコバルトブルーで塗り音なしで見る人を示し、残りを薄いグレーで音ありで見る人を示す図</title>
+        <rect x="20" y="52" width="260" height="34" fill="var(--line)"/>
+        <rect x="20" y="52" width="214" height="34" fill="var(--cobalt-vivid)"/>
+        <text x="28" y="36" font-size="13" font-weight="700" fill="var(--ink)">音なしで見る人</text>
+        <text x="260" y="106" text-anchor="end" font-size="13" fill="var(--ink3)">音あり</text>
+      </svg>
+      <figcaption>多くの<wbr>人が、<wbr>音を<wbr>消している。</figcaption>
+    </figure>
+    <p class="lead" style="margin-top:26px">だから<wbr>文字は、<wbr>あれば<wbr>良いものでは<wbr>ありません。<wbr>動画の<wbr>本体です。</p>
+    <div class="pair">
+      <div class="is-bad">
+        <span class="pair-label">音あり<wbr>前提</span>
+        <svg viewBox="0 0 120 150" role="img" aria-labelledby="fig3a-title">
+          <title id="fig3a-title">音の波マークだけがあり、文字のない画面の図</title>
+          <rect x="6" y="6" width="108" height="138" fill="none" stroke="var(--line2)" stroke-width="1.5"/>
+          <path d="M50,70 A14,14 0 0 1 50,100" fill="none" stroke="var(--ink3)" stroke-width="2"/>
+          <path d="M40,58 A26,26 0 0 1 40,112" fill="none" stroke="var(--ink3)" stroke-width="1.5" opacity=".6"/>
+          <circle cx="40" cy="85" r="3.5" fill="var(--ink3)"/>
+        </svg>
+      </div>
+      <div class="is-good">
+        <span class="pair-label">音なし<wbr>前提</span>
+        <svg viewBox="0 0 120 150" role="img" aria-labelledby="fig3b-title">
+          <title id="fig3b-title">画面いっぱいに大きな文字の塊が乗っている図。コバルトブルーで強調</title>
+          <rect x="6" y="6" width="108" height="138" fill="none" stroke="var(--cobalt-vivid)" stroke-width="1.5"/>
+          <rect x="20" y="62" width="80" height="36" fill="var(--cobalt-soft)" stroke="var(--cobalt-vivid)" stroke-width="1.5"/>
+          <rect x="30" y="72" width="60" height="7" rx="3.5" fill="var(--cobalt-text)"/>
+          <rect x="30" y="84" width="42" height="7" rx="3.5" fill="var(--cobalt-text)" opacity=".7"/>
+        </svg>
+      </div>
     </div>
-    <figcaption>貼って、<wbr>テーマを<wbr>入れるだけ。</figcaption>
-  </figure>
-  <div class="howto">
-    <h3 class="h3" style="margin-top:0">使い方は<span class="num">3</span>ステップ</h3>
-    <ol class="howto-steps">
-      <li><span class="howto-n"><span>1</span></span><span>〔　〕を、<wbr>自分の<wbr>動画に<wbr>書きかえる。</span></li>
-      <li><span class="howto-n"><span>2</span></span><span>出てきた<wbr>「強い一言」から、<span class="num">1つ</span><wbr>選ぶ。</span></li>
-      <li><span class="howto-n"><span>3</span></span><span>テロップは<wbr>声に<wbr>出して、<wbr>長い<wbr>所を<wbr>切る。</span></li>
-    </ol>
+    <p class="lead" style="margin-top:18px;text-align:center;font-size:12.5px;color:var(--ink3)">声より<wbr>先に、<wbr>文字で<wbr>伝える。</p>
   </div>
-  <p class="lead" style="margin-top:22px"><span class="nowrap">AI</span>の<wbr>案は、<wbr>たたき台です。<wbr>長い<wbr>所を<wbr>切り、<wbr>太く<wbr>大きく<wbr>出します。</p>
 </section>
 
 <div class="divider"></div>
 
-<section id="check" class="block reveal">
-  <span class="eyebrow">出す前に</span>
-  <h2 class="h2">音を<wbr>消して、<br>見返す</h2>
-  <p class="lead">投稿の<wbr>前に、<wbr>音を<wbr>消して<wbr>通しで<wbr>見ます。<wbr>それでも<wbr>意味が<wbr>通れば、<wbr>合格です。</p>
-  <figure>
-    <svg viewBox="0 0 330 140" role="img" aria-labelledby="fig20-title">
-      <title id="fig20-title">スピーカーに×印でミュートを示し、矢印で縦フレームを通しで見て、意味が通るかを確認する流れの図</title>
-      <path d="M40,50 A16,16 0 0 1 40,74" fill="none" stroke="var(--ink3)" stroke-width="2"/>
-      <circle cx="34" cy="62" r="4" fill="var(--cyan-vivid)"/>
-      <line x1="60" y1="50" x2="76" y2="74" stroke="var(--violet-vivid)" stroke-width="2.5" stroke-linecap="round"/>
-      <line x1="76" y1="50" x2="60" y2="74" stroke="var(--violet-vivid)" stroke-width="2.5" stroke-linecap="round"/>
-      <line x1="96" y1="62" x2="120" y2="62" stroke="var(--ink3)" stroke-width="2" stroke-linecap="round"/>
-      <path d="M114,56 L122,62 L114,68 Z" fill="var(--ink3)"/>
-      <rect x="140" y="34" width="56" height="56" rx="11" fill="none" stroke="var(--line2)" stroke-width="1.5"/>
-      <line x1="206" y1="62" x2="230" y2="62" stroke="var(--ink3)" stroke-width="2" stroke-linecap="round"/>
-      <path d="M224,56 L232,62 L224,68 Z" fill="var(--ink3)"/>
-      <rect x="250" y="40" width="56" height="44" rx="11" fill="var(--violet-soft)" stroke="var(--violet-vivid)" stroke-width="1.5"/>
-      <text x="278" y="66" text-anchor="middle" font-size="13" font-weight="600" fill="var(--violet-text)">通る？</text>
-    </svg>
-    <figcaption>音なしで、<wbr>通しで<wbr>見る。</figcaption>
-  </figure>
-  <p class="lead" style="margin-top:18px">分かりにくい<wbr>所は、<wbr>文字を<wbr>足すか、<wbr>大きくします。<wbr>ここで<wbr>直すと、<wbr>伸び方が<wbr>変わります。</p>
-  <figure>
-    <svg viewBox="0 0 330 300" role="img" aria-labelledby="fig21-title">
-      <title id="fig21-title">投稿前チェックボックス風リストの図。5項目が並び、各行の左にチェック枠、通ったものは強調色のチェック線が入っている</title>
-      <rect x="24" y="10" width="22" height="22" rx="7" fill="var(--violet-soft)" stroke="var(--violet-vivid)" stroke-width="1.5"/>
-      <path d="M29,21 L35,27 L42,15" fill="none" stroke="var(--violet-vivid)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-      <text x="56" y="24" font-size="13" fill="var(--ink)">最初の1枚に、強い</text>
-      <text x="56" y="40" font-size="13" fill="var(--ink)">一言があるか。</text>
-      <rect x="24" y="66" width="22" height="22" rx="7" fill="var(--violet-soft)" stroke="var(--violet-vivid)" stroke-width="1.5"/>
-      <path d="M29,77 L35,83 L42,71" fill="none" stroke="var(--violet-vivid)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-      <text x="56" y="80" font-size="13" fill="var(--ink)">大事な文字が、</text>
-      <text x="56" y="96" font-size="13" fill="var(--ink)">隠れていないか。</text>
-      <rect x="24" y="122" width="22" height="22" rx="7" fill="var(--violet-soft)" stroke="var(--violet-vivid)" stroke-width="1.5"/>
-      <path d="M29,133 L35,139 L42,127" fill="none" stroke="var(--violet-vivid)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-      <text x="56" y="136" font-size="13" fill="var(--ink)">文字は、太く</text>
-      <text x="56" y="152" font-size="13" fill="var(--ink)">大きいか。</text>
-      <rect x="24" y="178" width="22" height="22" rx="7" fill="var(--violet-soft)" stroke="var(--violet-vivid)" stroke-width="1.5"/>
-      <path d="M29,189 L35,195 L42,183" fill="none" stroke="var(--violet-vivid)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-      <text x="56" y="192" font-size="13" fill="var(--ink)">強調は、1語に</text>
-      <text x="56" y="208" font-size="13" fill="var(--ink)">絞れているか。</text>
-      <rect x="24" y="234" width="22" height="22" rx="7" fill="var(--violet-soft)" stroke="var(--violet-vivid)" stroke-width="1.5"/>
-      <path d="M29,245 L35,251 L42,239" fill="none" stroke="var(--violet-vivid)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-      <text x="56" y="248" font-size="13" fill="var(--ink)">音を消しても、</text>
-      <text x="56" y="264" font-size="13" fill="var(--ink)">意味が通るか。</text>
-    </svg>
-    <figcaption><span class="num">5つ</span>通れば、<wbr>出してよし。</figcaption>
-  </figure>
-  <p class="fine" style="margin-top:18px">成果を<wbr>保証する<wbr>ものでは<wbr>ありません。それでも、<wbr>音なしで<wbr>伝わる<wbr>動画は、<wbr>届きやすく<wbr>なります。</p>
-</section>
-
-<section id="outro" class="outro dark">
-  <span class="eyebrow">おわりに</span>
-  <h2 class="h2">まず<span class="num">1本</span>、<br>見直そう</h2>
-  <div class="stack">
-    <p>ここまで、<wbr>ありがとう<wbr>ございます。<wbr>次の<span class="num">1本</span>から、<wbr>音を<wbr>消して<wbr>見直してみてください。</p>
-  </div>
-  <figure>
-    <svg viewBox="0 0 330 170" role="img" aria-labelledby="fig22-title">
-      <title id="fig22-title">暗地に、縦型フレームの中央で光る大きな文字の塊を示す図。見せ方が決まった動画の象徴。強調色の縁</title>
-      <rect x="107" y="22" width="100" height="140" rx="18" fill="none" stroke="var(--cyan-deep)" stroke-opacity=".6" stroke-width="2"/>
-      <rect x="115" y="14" width="100" height="140" rx="18" fill="none" stroke="var(--card)" stroke-opacity=".25" stroke-width="2"/>
-      <rect x="130" y="60" width="70" height="50" rx="11" fill="rgba(183,166,238,.12)" stroke="var(--violet-bright)" stroke-width="2"/>
-      <rect x="140" y="74" width="50" height="10" rx="6" fill="var(--card)"/>
-      <rect x="140" y="90" width="36" height="10" rx="6" fill="var(--violet-bright)"/>
-    </svg>
-    <figcaption>見せ方で、<wbr>差がつく。</figcaption>
-  </figure>
-  <div class="stack">
-    <p>最初は<wbr>うまく<wbr>いかなくて、<wbr>当たり前です。<span class="num">1つ</span>ずつ<wbr>直せば、<wbr>少しずつ<wbr>読みやすく<wbr>なります。</p>
-    <p class="fine">成果を<wbr>保証する<wbr>ものでは<wbr>ありません。それでも、<wbr>続けた<wbr>人から<wbr>変わって<wbr>いきます。</p>
-  </div>
-  <div class="foot-divider"></div>
-  <div class="foot">
-    <p><span class="nowrap">ショート動画</span> 見せ方<wbr>テンプレート集</p>
+<section id="zone" class="reveal">
+  <header class="band dark">
+    <span class="band-no" aria-hidden="true">02</span>
+    <span class="band-eyebrow">置き場所</span>
+    <hr class="band-rule">
+    <h2 class="band-title">端と<wbr>下は、<br>隠れる</h2>
+  </header>
+  <div class="plate">
+    <p class="lead">画面の<wbr>端と<wbr>下には、<wbr>ボタンや<wbr>説明が<wbr>重なります。<wbr>そこに<wbr>置いた<wbr>文字は、<wbr>隠れて<wbr>読めません。</p>
+    <figure>
+      <svg viewBox="0 0 300 260" role="img" aria-labelledby="fig4-title">
+        <title id="fig4-title">縦型スマホ画面フレームの図。中央から上に安全地帯の点線枠があり、上下の帯はグレーで隠れる領域として示されている</title>
+        <rect x="90" y="10" width="120" height="240" rx="16" fill="none" stroke="var(--ink)" stroke-width="2"/>
+        <rect x="96" y="16" width="108" height="40" fill="var(--line)"/>
+        <text x="150" y="40" text-anchor="middle" font-size="12" fill="var(--ink3)">ここは隠れる</text>
+        <rect x="96" y="194" width="108" height="40" fill="var(--line)"/>
+        <text x="150" y="218" text-anchor="middle" font-size="12" fill="var(--ink3)">ここも隠れる</text>
+        <rect x="102" y="66" width="96" height="118" fill="none" stroke="var(--cobalt-vivid)" stroke-width="2" stroke-dasharray="5 4"/>
+        <text x="150" y="130" text-anchor="middle" font-size="13" font-weight="700" fill="var(--cobalt-text)">安全地帯</text>
+      </svg>
+      <figcaption>真ん中〜<wbr>上に、<wbr>置く。</figcaption>
+    </figure>
+    <figure>
+      <svg viewBox="0 0 300 190" role="img" aria-labelledby="fig5-title">
+        <title id="fig5-title">スマホ画面の下2割にボタン類の丸や線が並び、そこに文字を置くと重なって読めなくなる様子を示す図</title>
+        <rect x="70" y="10" width="160" height="170" rx="14" fill="none" stroke="var(--ink)" stroke-width="2"/>
+        <rect x="76" y="140" width="148" height="34" fill="var(--sand-soft)" stroke="var(--sand-vivid)" stroke-width="1.5"/>
+        <circle cx="98" cy="157" r="9" fill="none" stroke="var(--sand-text)" stroke-width="1.5"/>
+        <circle cx="150" cy="157" r="9" fill="none" stroke="var(--sand-text)" stroke-width="1.5"/>
+        <circle cx="202" cy="157" r="9" fill="none" stroke="var(--sand-text)" stroke-width="1.5"/>
+        <rect x="82" y="150" width="120" height="6" rx="3" fill="var(--ink3)" opacity=".35"/>
+      </svg>
+      <figcaption>下<span class="nowrap">2割</span>は、<wbr>危ない。</figcaption>
+    </figure>
   </div>
 </section>
 
-</main>
+<section id="first" class="first dark reveal">
+  <header class="band">
+    <span class="band-no" aria-hidden="true">03</span>
+    <span class="band-eyebrow">いちばん<wbr>大事な話</span>
+    <hr class="band-rule">
+    <h2 class="band-title">最初の<span class="nowrap">1枚</span>が、<br>サムネに<wbr>なる</h2>
+  </header>
+  <div class="plate" style="background:transparent;padding-top:6px">
+    <p class="lead">ショート動画は、<wbr>最初の<wbr>1フレームが<wbr>サムネの<wbr>代わりです。<wbr>ここで<wbr>止まるか、<wbr>流されるかが<wbr>決まります。</p>
+    <figure>
+      <svg viewBox="0 0 300 250" role="img" aria-labelledby="fig6-title">
+        <title id="fig6-title">スマホ画面フレームいっぱいに特大の文字が入っている図。文字の一部が明るい差し色になっている</title>
+        <rect x="80" y="8" width="140" height="234" rx="16" fill="none" stroke="var(--card)" stroke-width="2" stroke-opacity=".55"/>
+        <rect x="90" y="80" width="120" height="92" fill="rgba(255,255,255,.06)" stroke="var(--sand-vivid)" stroke-width="1.5"/>
+        <text x="150" y="116" text-anchor="middle" font-size="16" font-weight="700" fill="var(--card)">強い一言を</text>
+        <text x="150" y="140" text-anchor="middle" font-size="16" font-weight="700" fill="var(--sand-bright)">画面いっぱい</text>
+        <text x="150" y="164" text-anchor="middle" font-size="16" font-weight="700" fill="var(--card)">に出す。</text>
+      </svg>
+      <figcaption>1枚目で、<wbr>勝負が<wbr>決まる。</figcaption>
+    </figure>
+    <p class="lead" style="margin-top:24px">だから、<span class="nowrap">0〜3秒</span>で<wbr>強い<wbr>言葉を、<wbr>画面いっぱいに<wbr>出します。<wbr>小さく<wbr>始めては<wbr>いけません。</p>
+    <div class="pair">
+      <div class="is-bad" style="border-color:rgba(255,255,255,.25)">
+        <span class="pair-label" style="color:var(--sand-bright)">弱い<span class="nowrap">1枚</span></span>
+        <svg viewBox="0 0 120 150" role="img" aria-labelledby="fig7a-title">
+          <title id="fig7a-title">小さい文字と余白ばかりのスマホ画面の図</title>
+          <rect x="6" y="6" width="108" height="138" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="1.5"/>
+          <rect x="42" y="66" width="36" height="6" rx="3" fill="rgba(255,255,255,.4)"/>
+          <rect x="48" y="78" width="24" height="6" rx="3" fill="rgba(255,255,255,.25)"/>
+        </svg>
+      </div>
+      <div class="is-good" style="border-color:var(--sand-vivid)">
+        <span class="pair-label" style="color:var(--sand-bright)">強い<span class="nowrap">1枚</span></span>
+        <svg viewBox="0 0 120 150" role="img" aria-labelledby="fig7b-title">
+          <title id="fig7b-title">画面いっぱいの大きな文字が入ったスマホ画面の図。差し色の枠で強調</title>
+          <rect x="6" y="6" width="108" height="138" fill="none" stroke="var(--sand-vivid)" stroke-width="2"/>
+          <rect x="16" y="46" width="88" height="58" fill="rgba(217,199,167,.14)" stroke="var(--sand-vivid)" stroke-width="1.5"/>
+          <rect x="26" y="60" width="68" height="9" rx="4.5" fill="var(--sand-bright)"/>
+          <rect x="26" y="76" width="52" height="9" rx="4.5" fill="var(--sand-bright)" opacity=".8"/>
+        </svg>
+      </div>
+    </div>
+    <p class="lead" style="margin-top:22px;padding-bottom:8px">2026年<wbr>7月<wbr>時点でも、<wbr>この<wbr>最初の<wbr>見せ方が、<wbr>伸びるかどうかを<wbr>大きく<wbr>左右します。</p>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section id="telop" class="reveal">
+  <header class="band dark">
+    <span class="band-no" aria-hidden="true">04</span>
+    <span class="band-eyebrow c-cobalt">見せ方の<wbr>基本</span>
+    <hr class="band-rule c-cobalt">
+    <h2 class="band-title">太く、<wbr>短く、<br><span class="nowrap">2行</span>まで</h2>
+  </header>
+  <div class="plate">
+    <p class="lead">細い<wbr>文字と<wbr>小さい<wbr>文字は、<wbr>スマホでは<wbr>読めません。<wbr>太い<wbr>ゴシックで、<wbr>大きく<wbr>出します。</p>
+    <figure>
+      <svg viewBox="0 0 300 130" role="img" aria-labelledby="fig8-title">
+        <title id="fig8-title">1行は14字まで・2行までであることを示す帯の図。3行目には×印が付く</title>
+        <rect x="20" y="16" width="260" height="26" fill="var(--cobalt-soft)"/>
+        <text x="32" y="34" font-size="12" fill="var(--cobalt-text)">1行目・14字まで</text>
+        <rect x="20" y="52" width="260" height="26" fill="var(--cobalt-soft)"/>
+        <text x="32" y="70" font-size="12" fill="var(--cobalt-text)">2行目・ここまで</text>
+        <rect x="20" y="88" width="260" height="26" fill="var(--line)"/>
+        <text x="32" y="106" font-size="12" fill="var(--ink3)">3行目は使わない</text>
+        <path d="M270,92 L292,114 M292,92 L270,114" stroke="var(--sand-text)" stroke-width="2.5" stroke-linecap="round"/>
+      </svg>
+      <figcaption>1行は<wbr>短く、<span class="nowrap">2行</span>まで。</figcaption>
+    </figure>
+    <div class="pair">
+      <div class="is-good">
+        <span class="pair-label">太い<wbr>字</span>
+        <svg viewBox="0 0 120 90" role="img" aria-labelledby="fig9a-title">
+          <title id="fig9a-title">太いゴシックの文字がはっきり見える図</title>
+          <rect x="10" y="34" width="100" height="18" rx="4" fill="var(--cobalt-text)"/>
+        </svg>
+      </div>
+      <div class="is-bad">
+        <span class="pair-label">細い<wbr>字</span>
+        <svg viewBox="0 0 120 90" role="img" aria-labelledby="fig9b-title">
+          <title id="fig9b-title">細い文字がかすれて見えにくい様子を線で示した図</title>
+          <rect x="10" y="41" width="100" height="4" rx="2" fill="var(--ink3)" opacity=".55"/>
+        </svg>
+      </div>
+    </div>
+    <p class="lead" style="margin-top:18px;text-align:center;font-size:12.5px;color:var(--ink3)">細い字は、<wbr>読まれない。</p>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section id="sync" class="reveal">
+  <header class="band dark">
+    <span class="band-no" aria-hidden="true">05</span>
+    <span class="band-eyebrow">目を<wbr>止めない</span>
+    <hr class="band-rule">
+    <h2 class="band-title">話と<wbr>文字を、<br>合わせる</h2>
+  </header>
+  <div class="plate">
+    <p class="lead">話した<wbr>言葉が、<wbr>その場で<wbr>文字になると、<wbr>頭に<wbr>すっと<wbr>入ります。<wbr>声と<wbr>文字が<wbr>ずれると、<wbr>読みにくく<wbr>なります。</p>
+    <figure>
+      <svg viewBox="0 0 300 120" role="img" aria-labelledby="fig10-title">
+        <title id="fig10-title">上下2本の帯（声と文字）が同じ位置で縦線がそろい同期している様子を示す図</title>
+        <text x="20" y="26" font-size="12" fill="var(--ink3)">声</text>
+        <rect x="20" y="34" width="260" height="18" fill="var(--line)"/>
+        <text x="20" y="80" font-size="12" fill="var(--ink3)">文字</text>
+        <rect x="20" y="88" width="260" height="18" fill="var(--line)"/>
+        <line x1="150" y1="30" x2="150" y2="110" stroke="var(--cobalt-vivid)" stroke-width="2"/>
+      </svg>
+      <figcaption>声と<wbr>文字を、<wbr>ぴったり。</figcaption>
+    </figure>
+    <p class="lead" style="margin-top:24px">2〜3秒<wbr>ごとに、<wbr>文字や<wbr>画面を<wbr>変えます。<wbr>変化が<wbr>ないと、<wbr>人は<wbr>飽きて<wbr>離れます。</p>
+    <figure>
+      <svg viewBox="0 0 300 90" role="img" aria-labelledby="fig11-title">
+        <title id="fig11-title">横に等間隔の目盛りが並び2〜3秒ごとの変化を示す図。1本だけ強調されている</title>
+        <line x1="20" y1="45" x2="280" y2="45" stroke="var(--line2)" stroke-width="1.5"/>
+        <line x1="20" y1="30" x2="20" y2="60" stroke="var(--ink3)" stroke-width="1.5"/>
+        <line x1="86" y1="30" x2="86" y2="60" stroke="var(--ink3)" stroke-width="1.5"/>
+        <line x1="152" y1="20" x2="152" y2="70" stroke="var(--cobalt-vivid)" stroke-width="2.5"/>
+        <line x1="218" y1="30" x2="218" y2="60" stroke="var(--ink3)" stroke-width="1.5"/>
+        <line x1="280" y1="30" x2="280" y2="60" stroke="var(--ink3)" stroke-width="1.5"/>
+      </svg>
+      <figcaption><span class="nowrap">2〜3秒</span>ごとに、<wbr>ひと<wbr>変化。</figcaption>
+    </figure>
+    <figure>
+      <svg viewBox="0 0 300 130" role="img" aria-labelledby="fig12-title">
+        <title id="fig12-title">文字が1語ずつ増えていく様子を3段の帯で示す図</title>
+        <rect x="20" y="16" width="60" height="24" fill="var(--cobalt-text)"/>
+        <rect x="20" y="52" width="120" height="24" fill="var(--cobalt-text)"/>
+        <rect x="20" y="88" width="180" height="24" fill="var(--cobalt-text)"/>
+      </svg>
+      <figcaption>1語ずつ<wbr>出すと、<wbr>目が<wbr>動く。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section id="keyword" class="reveal">
+  <header class="band dark">
+    <span class="band-no" aria-hidden="true">06</span>
+    <span class="band-eyebrow c-cobalt">メリハリ</span>
+    <hr class="band-rule c-cobalt">
+    <h2 class="band-title">全部<wbr>目立たせると、<br>何も<wbr>残らない</h2>
+  </header>
+  <div class="plate">
+    <p class="lead">画面の<wbr>文字を<wbr>全部<wbr>強調すると、<wbr>どれも<wbr>目立ちません。<wbr>強調は、<span class="num">1語</span>だけに<wbr>します。</p>
+    <div class="pair">
+      <div class="is-bad">
+        <span class="pair-label">全部<wbr>強調</span>
+        <svg viewBox="0 0 120 100" role="img" aria-labelledby="fig13a-title">
+          <title id="fig13a-title">全部の言葉が太字で囲まれてうるさく見える図</title>
+          <rect x="10" y="14" width="100" height="16" rx="3" fill="none" stroke="var(--ink3)" stroke-width="2"/>
+          <rect x="10" y="38" width="100" height="16" rx="3" fill="none" stroke="var(--ink3)" stroke-width="2"/>
+          <rect x="10" y="62" width="100" height="16" rx="3" fill="none" stroke="var(--ink3)" stroke-width="2"/>
+        </svg>
+      </div>
+      <div class="is-good">
+        <span class="pair-label">1語だけ<wbr>強調</span>
+        <svg viewBox="0 0 120 100" role="img" aria-labelledby="fig13b-title">
+          <title id="fig13b-title">1語だけが差し色で強調され他は普通の図</title>
+          <rect x="10" y="14" width="100" height="10" rx="2" fill="var(--line2)"/>
+          <rect x="10" y="42" width="70" height="16" rx="3" fill="var(--cobalt-text)"/>
+          <rect x="10" y="68" width="100" height="10" rx="2" fill="var(--line2)"/>
+        </svg>
+      </div>
+    </div>
+    <p class="lead" style="margin-top:18px;text-align:center;font-size:12.5px;color:var(--ink3)">強調は、<wbr>1語だけ。</p>
+    <p class="lead" style="margin-top:26px">強調の<wbr>色も、<span class="num">1つ</span>に<wbr>決めます。<wbr>色を<wbr>増やすほど、<wbr>散らかって<wbr>見えます。</p>
+    <figure>
+      <svg viewBox="0 0 300 70" role="img" aria-labelledby="fig14-title">
+        <title id="fig14-title">1つの文の中でキーワード1語だけに下線が引かれている図</title>
+        <text x="20" y="32" font-size="13" fill="var(--ink)">一番<tspan fill="var(--cobalt-text)" font-weight="700">大事な</tspan>言葉に</text>
+        <line x1="52" y1="38" x2="98" y2="38" stroke="var(--cobalt-vivid)" stroke-width="2"/>
+      </svg>
+      <figcaption>いちばん<wbr>大事な、<span class="num">1語</span>に。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section id="contrast" class="reveal">
+  <header class="band dark">
+    <span class="band-no" aria-hidden="true">07</span>
+    <span class="band-eyebrow">読めるように</span>
+    <hr class="band-rule">
+    <h2 class="band-title">背景に、<br>負けない<wbr>ように</h2>
+  </header>
+  <div class="plate">
+    <p class="lead">明るい<wbr>背景に<wbr>白い<wbr>文字を<wbr>置くと、<wbr>消えて<wbr>見えません。<wbr>文字が<wbr>読めなければ、<wbr>意味が<wbr>ありません。</p>
+    <div class="pair">
+      <div class="is-bad">
+        <span class="pair-label">帯なし</span>
+        <svg viewBox="0 0 120 100" role="img" aria-labelledby="fig15a-title">
+          <title id="fig15a-title">明るい面に薄い文字が置かれ消えかけている図</title>
+          <rect x="6" y="6" width="108" height="88" fill="var(--paper)"/>
+          <rect x="30" y="42" width="60" height="10" rx="2" fill="var(--card)" stroke="var(--line2)" stroke-width="1"/>
+        </svg>
+      </div>
+      <div class="is-good">
+        <span class="pair-label">帯あり</span>
+        <svg viewBox="0 0 120 100" role="img" aria-labelledby="fig15b-title">
+          <title id="fig15b-title">帯を敷いた上に白文字がくっきり見える図</title>
+          <rect x="6" y="6" width="108" height="88" fill="var(--paper)"/>
+          <rect x="18" y="38" width="84" height="20" fill="var(--ink)"/>
+          <rect x="26" y="45" width="60" height="6" rx="3" fill="var(--card)"/>
+        </svg>
+      </div>
+    </div>
+    <p class="lead" style="margin-top:18px;text-align:center;font-size:12.5px;color:var(--ink3)">帯を<wbr>敷くと、<wbr>消えない。</p>
+    <p class="lead" style="margin-top:26px">文字の<wbr>下に<wbr>帯を<wbr>敷くか、<wbr>縁取るか、<wbr>背景を<wbr>暗くします。<wbr>どれか<span class="num">1つ</span>で、<wbr>ぐっと<wbr>読みやすく<wbr>なります。</p>
+    <div class="chipgrid" style="grid-template-columns:1fr 1fr 1fr">
+      <div class="chip"><strong>帯</strong>下に敷く</div>
+      <div class="chip"><strong>縁</strong>輪郭を付ける</div>
+      <div class="chip"><strong>暗く</strong>背景を沈める</div>
+    </div>
+    <p class="lead" style="margin-top:16px;text-align:center;font-size:12.5px;color:var(--ink3)">帯・縁・<wbr>暗く、から<span class="num">1つ</span>。</p>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section id="layer" class="reveal">
+  <header class="band dark">
+    <span class="band-no" aria-hidden="true">08</span>
+    <span class="band-eyebrow c-cobalt">文字は<span class="nowrap">2種類</span></span>
+    <hr class="band-rule c-cobalt">
+    <h2 class="band-title">字幕と<wbr>見出しは、<br>役割が<wbr>ちがう</h2>
+  </header>
+  <div class="plate">
+    <p class="lead">字幕は、<wbr>話した<wbr>言葉を<wbr>そのまま<wbr>文字にした<wbr>ものです。<wbr>聞こえない<wbr>人の<wbr>助けに<wbr>なります。</p>
+    <p class="lead" style="margin-top:16px">見出し<wbr>テロップは、<wbr>道しるべです。<wbr>今から<wbr>何の<wbr>話か、<wbr>一目で<wbr>分かるように<wbr>します。</p>
+    <figure>
+      <svg viewBox="0 0 300 220" role="img" aria-labelledby="fig17-title">
+        <title id="fig17-title">縦フレームを2層に分け、上に大きな見出しテロップ、下に小さめの字幕を配置した図</title>
+        <rect x="90" y="10" width="120" height="200" rx="16" fill="none" stroke="var(--ink)" stroke-width="2"/>
+        <rect x="98" y="46" width="104" height="40" fill="var(--cobalt-soft)" stroke="var(--cobalt-vivid)" stroke-width="1.5"/>
+        <text x="150" y="70" text-anchor="middle" font-size="12" font-weight="700" fill="var(--cobalt-text)">見出し(道しるべ)</text>
+        <rect x="98" y="168" width="104" height="24" fill="var(--line)"/>
+        <text x="150" y="184" text-anchor="middle" font-size="12" fill="var(--ink3)">字幕(声の文字)</text>
+      </svg>
+      <figcaption>見出しで<wbr>導き、<wbr>字幕で<wbr>補う。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section id="ng" class="reveal">
+  <header class="band dark">
+    <span class="band-no" aria-hidden="true">09</span>
+    <span class="band-eyebrow">気を<wbr>つける</span>
+    <hr class="band-rule">
+    <h2 class="band-title">やりがちな、<br><span class="num">5つ</span>のNG</h2>
+  </header>
+  <div class="plate">
+    <figure>
+      <svg viewBox="0 0 300 200" role="img" aria-labelledby="fig18-title">
+        <title id="fig18-title">やりがちなNGを5項目並べ、それぞれに×印を付けたチェックリストの図</title>
+        <g>
+          <line x1="30" y1="20" x2="42" y2="32" stroke="var(--sand-text)" stroke-width="2" stroke-linecap="round"/>
+          <line x1="42" y1="20" x2="30" y2="32" stroke="var(--sand-text)" stroke-width="2" stroke-linecap="round"/>
+          <text x="52" y="30" font-size="12.5" fill="var(--ink)">文字が細い</text>
+        </g>
+        <g>
+          <line x1="30" y1="58" x2="42" y2="70" stroke="var(--sand-text)" stroke-width="2" stroke-linecap="round"/>
+          <line x1="42" y1="58" x2="30" y2="70" stroke="var(--sand-text)" stroke-width="2" stroke-linecap="round"/>
+          <text x="52" y="68" font-size="12.5" fill="var(--ink)">文字が小さい</text>
+        </g>
+        <g>
+          <line x1="30" y1="96" x2="42" y2="108" stroke="var(--sand-text)" stroke-width="2" stroke-linecap="round"/>
+          <line x1="42" y1="96" x2="30" y2="108" stroke="var(--sand-text)" stroke-width="2" stroke-linecap="round"/>
+          <text x="52" y="106" font-size="12.5" fill="var(--ink)">大事な文字が下</text>
+        </g>
+        <g>
+          <line x1="30" y1="134" x2="42" y2="146" stroke="var(--sand-text)" stroke-width="2" stroke-linecap="round"/>
+          <line x1="42" y1="134" x2="30" y2="146" stroke="var(--sand-text)" stroke-width="2" stroke-linecap="round"/>
+          <text x="52" y="144" font-size="12.5" fill="var(--ink)">1画面に詰めすぎ</text>
+        </g>
+        <g>
+          <line x1="30" y1="172" x2="42" y2="184" stroke="var(--sand-text)" stroke-width="2" stroke-linecap="round"/>
+          <line x1="42" y1="172" x2="30" y2="184" stroke="var(--sand-text)" stroke-width="2" stroke-linecap="round"/>
+          <text x="52" y="182" font-size="12.5" fill="var(--ink)">背景に埋もれる</text>
+        </g>
+      </svg>
+      <figcaption>この<span class="num">5つ</span>を、<wbr>避ける。</figcaption>
+    </figure>
+    <div class="rows">
+      <div class="row"><span class="row-n">01</span><span class="row-t">文字が<wbr>細い。<wbr>太い<wbr>ゴシックに。</span></div>
+      <div class="row"><span class="row-n">02</span><span class="row-t">文字が<wbr>小さい。<wbr>大きく<wbr>する。</span></div>
+      <div class="row"><span class="row-n">03</span><span class="row-t">大事な<wbr>文字を<wbr>下に<wbr>置く。<wbr>中央〜<wbr>上へ。</span></div>
+      <div class="row"><span class="row-n">04</span><span class="row-t"><span class="num">1</span>画面に<wbr>詰め込みすぎ。<span class="num">2行</span>までに。</span></div>
+      <div class="row"><span class="row-n">05</span><span class="row-t">背景に<wbr>埋もれる。<wbr>帯か<wbr>縁取りを。</span></div>
+    </div>
+    <p class="lead" style="margin-top:20px">どれも、<wbr>直すのは<wbr>簡単です。<span class="num">1つ</span>ずつ<wbr>見直すだけで、<wbr>見え方が<wbr>変わります。</p>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section id="ai" class="reveal">
+  <header class="band dark">
+    <span class="band-no" aria-hidden="true">10</span>
+    <span class="band-eyebrow c-cobalt">時短の<wbr>コツ</span>
+    <hr class="band-rule c-cobalt">
+    <h2 class="band-title">テロップ案も、<br>AIに<wbr>出させる</h2>
+  </header>
+  <div class="plate">
+    <p class="lead">字幕と<wbr>テロップの<wbr>案は、<wbr>AIに<wbr>出させると<wbr>速いです。<wbr>ChatGPTや<wbr>Geminiに、<wbr>次の<wbr>文を<wbr>貼ります。</p>
+    <div class="prompt-box">
+      <div class="prompt-head">
+        <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="2" width="9" height="11" rx="1.5" fill="none" stroke="var(--sand-bright)" stroke-width="1.4"/><rect x="5.5" y="0.5" width="4" height="2.2" rx="0.8" fill="var(--sand-bright)"/></svg>
+        <span class="prompt-head-label">貼って使う<wbr>プロンプト</span>
+      </div>
+      <pre class="prompt-body">あなたは、<wbr>ショート動画の<wbr>編集者です。
+音を<wbr>消して<wbr>見る人にも<wbr>伝わる、<wbr>テロップ設計を<wbr>作ってください。
+・動画の<wbr>テーマ：<span class="prompt-ph">〔ここに<wbr>書く〕</span>
+・話す<wbr>内容（あれば）：<span class="prompt-ph">〔ここに<wbr>書く〕</span>
+
+出してほしい<wbr>もの：
+①最初の<span class="num">1枚</span>に<wbr>出す<wbr>「強い<wbr>一言」を<span class="num">3案</span>（<span class="nowrap">10〜14文字</span>・<wbr>画面いっぱい<wbr>向け）。
+②本編の<wbr>テロップ案（<span class="num">1行</span><span class="nowrap">14文字</span>まで・<span class="num">2行</span>まで・<wbr>話し<wbr>言葉）。
+③強調する<span class="num">1語</span>（<wbr>各テロップで<span class="num">1つ</span>だけ）。
+④気を<wbr>つける点（<wbr>下に<wbr>置かない・<wbr>帯で<wbr>読ませる<wbr>など）を<wbr>一言ずつ。
+
+むずかしい<wbr>言葉は<wbr>使わず、<wbr>短く<wbr>まとめて<wbr>ください。</pre>
+    </div>
+    <p class="lead" style="margin-top:6px;text-align:center;font-size:12.5px;color:var(--ink3)">貼って、<wbr>テーマを<wbr>入れるだけ。</p>
+    <div class="howto">
+      <p class="howto-title">使い方は<span class="nowrap">3ステップ</span></p>
+      <ul class="howto-steps">
+        <li><span class="howto-n">1</span><span>〔　〕を、<wbr>自分の<wbr>動画に<wbr>書きかえる。</span></li>
+        <li><span class="howto-n">2</span><span>出てきた<wbr>「強い<wbr>一言」から、<span class="num">1つ</span>選ぶ。</span></li>
+        <li><span class="howto-n">3</span><span>テロップは<wbr>声に<wbr>出して、<wbr>長い<wbr>所を<wbr>切る。</span></li>
+      </ul>
+    </div>
+    <p class="lead" style="margin-top:18px">AIの<wbr>案は、<wbr>たたき台です。<wbr>長い<wbr>所を<wbr>切り、<wbr>太く<wbr>大きく<wbr>出します。</p>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section id="check" class="reveal">
+  <header class="band dark">
+    <span class="band-no" aria-hidden="true">11</span>
+    <span class="band-eyebrow">出す前に</span>
+    <hr class="band-rule">
+    <h2 class="band-title">音を<wbr>消して、<br>見返す</h2>
+  </header>
+  <div class="plate">
+    <p class="lead">投稿の<wbr>前に、<wbr>音を<wbr>消して<wbr>通しで<wbr>見ます。<wbr>それでも<wbr>意味が<wbr>通れば、<wbr>合格です。</p>
+    <figure>
+      <svg viewBox="0 0 300 90" role="img" aria-labelledby="fig20-title">
+        <title id="fig20-title">スピーカーに×印を付けたミュークの図から矢印でつながり画面を通して見る流れ、最後にチェックマークが付く図</title>
+        <path d="M20,36 L30,36 L42,26 L42,64 L30,54 L20,54 Z" fill="var(--ink3)"/>
+        <line x1="46" y1="30" x2="58" y2="60" stroke="var(--sand-text)" stroke-width="2" stroke-linecap="round"/>
+        <line x1="58" y1="30" x2="46" y2="60" stroke="var(--sand-text)" stroke-width="2" stroke-linecap="round"/>
+        <line x1="70" y1="45" x2="110" y2="45" stroke="var(--line2)" stroke-width="2"/>
+        <path d="M104,38 L112,45 L104,52" fill="none" stroke="var(--line2)" stroke-width="2"/>
+        <rect x="122" y="18" width="60" height="54" rx="8" fill="none" stroke="var(--ink)" stroke-width="2"/>
+        <line x1="192" y1="45" x2="232" y2="45" stroke="var(--line2)" stroke-width="2"/>
+        <path d="M226,38 L234,45 L226,52" fill="none" stroke="var(--line2)" stroke-width="2"/>
+        <path d="M248,45 L262,58 L282,32" fill="none" stroke="var(--cobalt-vivid)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <figcaption>音なしで、<wbr>通しで<wbr>見る。</figcaption>
+    </figure>
+    <p class="lead" style="margin-top:24px">分かりにくい<wbr>所は、<wbr>文字を<wbr>足すか、<wbr>大きくします。<wbr>ここで<wbr>直すと、<wbr>伸び方が<wbr>変わります。</p>
+    <div class="rows">
+      <div class="row"><span class="row-n">01</span><span class="row-t">最初の<span class="num">1枚</span>に、<wbr>強い<wbr>一言が<wbr>あるか。</span></div>
+      <div class="row"><span class="row-n">02</span><span class="row-t">大事な<wbr>文字が、<wbr>隠れていないか。</span></div>
+      <div class="row"><span class="row-n">03</span><span class="row-t">文字は、<wbr>太く<wbr>大きいか。</span></div>
+      <div class="row"><span class="row-n">04</span><span class="row-t">強調は、<span class="num">1語</span>に<wbr>絞れているか。</span></div>
+      <div class="row"><span class="row-n">05</span><span class="row-t">音を<wbr>消しても、<wbr>意味が<wbr>通るか。</span></div>
+    </div>
+    <p class="lead" style="margin-top:18px;text-align:center;font-size:12.5px;color:var(--ink3)"><span class="num">5つ</span>通れば、<wbr>出してよし。</p>
+    <p class="lead" style="margin-top:26px;padding-bottom:8px">成果を保証するものではありません。それでも、音なしで伝わる動画は、届きやすくなります。</p>
+  </div>
+</section>
+
+<section id="outro" class="outro dark reveal">
+  <header class="band">
+    <span class="band-eyebrow">おわりに</span>
+    <hr class="band-rule">
+    <h2 class="band-title">まず<span class="num">1本</span>、<br>見直そう</h2>
+  </header>
+  <div class="outro-plate">
+    <p class="lead">ここまで、<wbr>ありがとうございます。<wbr>次の<span class="num">1本</span>から、<wbr>音を<wbr>消して<wbr>見直してみてください。</p>
+    <figure>
+      <svg viewBox="0 0 300 200" role="img" aria-labelledby="fig22-title">
+        <title id="fig22-title">暗地の中央に縦フレームがあり、その中で光る大きな文字の塊が浮かぶ図。見せ方が決まった動画の象徴</title>
+        <rect x="100" y="10" width="100" height="180" rx="16" fill="none" stroke="var(--card)" stroke-opacity=".4" stroke-width="2"/>
+        <rect x="108" y="72" width="84" height="60" fill="var(--sand-deep)" stroke="var(--sand-vivid)" stroke-width="1.5"/>
+        <text x="150" y="100" text-anchor="middle" font-size="13" font-weight="700" fill="var(--sand-bright)">見せ方で</text>
+        <text x="150" y="120" text-anchor="middle" font-size="12" fill="var(--card)" opacity=".8">差がつく</text>
+      </svg>
+      <figcaption>見せ方で、<wbr>差がつく。</figcaption>
+    </figure>
+    <p class="lead" style="margin-top:22px">最初は<wbr>うまくいかなくて、<wbr>当たり前です。<span class="num">1つ</span>ずつ<wbr>直せば、<wbr>少しずつ<wbr>読みやすくなります。</p>
+    <p class="lead" style="margin-top:16px;padding-bottom:4px">成果を保証するものではありません。それでも、続けた人から変わっていきます。</p>
+    <div class="cta">
+      <span class="cta-eyebrow">もっと<wbr>見せ方を<wbr>学びたい<wbr>人へ</span>
+      <a class="cta-link" href="https://www.instagram.com/ai_fukugyo_yumi_/" target="_blank" rel="noopener">Instagramを<wbr>フォロー</a>
+      <p class="cta-handle">@ai_fukugyo_yumi_</p>
+    </div>
+  </div>
+</section>
+
+<div class="foot outro-foot">
+  <p>ショート動画 見せ方テンプレート集</p>
+</div>
+
+</div>
 <script>
 (function(){
   var bar = document.getElementById('progress');
